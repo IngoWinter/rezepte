@@ -21,6 +21,7 @@ Neues Objekt in `rezepte.json` eintragen:
 | `portionen` | ja | Grundmenge, auf die sich die Zutaten beziehen |
 | `zutaten` | ja | Liste aus `menge` (Zahl oder `null`), `einheit`, `name`, optional `vorrat: true` |
 | `schritte` | ja | Liste der Arbeitsschritte |
+| `quelle` | ja | `name` und optional `url` der Original-Rezeptseite, z. B. `{ "name": "Chefkoch", "url": "https://…" }`. Ohne `url` erscheint nur der Name. |
 | `tags` | nein | für den Filter in der Übersicht |
 | `passtZu` | nein | Beilagen- oder Kombi-Hinweis |
 | `notizen` | nein | Erfahrungen, Abweichungen |

@@ -98,6 +98,8 @@ h2 { font-size: 1.375rem; font-weight: 800; margin-bottom: 0.75rem; }
 
 .passt { color: var(--tinte-leise); font-style: italic; margin: 0; }
 
+.quelle { color: var(--tinte-leise); font-size: 0.9375rem; margin: 0.25rem 0 0; }
+
 .zurueck { font-family: var(--titel); font-weight: 500; color: var(--tinte-leise); }
 
 .block { margin-top: 2.5rem; }

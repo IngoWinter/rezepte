@@ -34,6 +34,14 @@ function menge(z, faktor) {
   return `${zahl(z.menge * faktor)} ${esc(z.einheit)}`.trim();
 }
 
+function quelle(q) {
+  if (!q || !q.name) return '';
+  const link = /^https?:\/\//.test(q.url || '')
+    ? `<a href="${esc(q.url)}" target="_blank" rel="noopener noreferrer">${esc(q.name)}</a>`
+    : esc(q.name);
+  return `<p class="quelle">Quelle: ${link}</p>`;
+}
+
 function findeRezept(id) {
   return rezepte.find(r => r.id === id);
 }
@@ -99,6 +107,7 @@ function zeigeRezept(id) {
     <a class="zurueck" href="#/">Alle Rezepte</a>
     <h1 class="rezepttitel">${esc(r.titel)}</h1>
     ${r.passtZu ? `<p class="passt">Passt zu ${esc(r.passtZu)}</p>` : ''}
+    ${quelle(r.quelle)}
 
     <section class="block">
       <div class="zutaten-kopf">

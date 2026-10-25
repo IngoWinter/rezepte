@@ -5,6 +5,7 @@
     "portionen": 4,
     "tags": ["salat", "beilage", "schwedisch"],
     "passtZu": "Köttbullar mit Pommes",
+    "quelle": { "name": "Eigenes Rezept" },
     "zutaten": [
       { "menge": 2, "einheit": "Stück", "name": "Salatgurke" },
       { "menge": 1, "einheit": "TL", "name": "Salz", "vorrat": true },
