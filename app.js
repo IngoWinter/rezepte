@@ -39,7 +39,10 @@ function quelle(q) {
   const link = /^https?:\/\//.test(q.url || '')
     ? `<a href="${esc(q.url)}" target="_blank" rel="noopener noreferrer">${esc(q.name)}</a>`
     : esc(q.name);
-  return `<p class="quelle">Quelle: ${link}</p>`;
+  const video = /^https?:\/\//.test(q.video || '')
+    ? `, <a href="${esc(q.video)}" target="_blank" rel="noopener noreferrer">Video</a>`
+    : '';
+  return `<p class="quelle">Quelle: ${link}${video}</p>`;
 }
 
 function schritteListe(schritte) {

@@ -3,17 +3,56 @@
     "id": "schwedischer-gurkensalat",
     "titel": "Schwedischer Gurkensalat",
     "portionen": 4,
-    "tags": ["salat", "beilage", "schwedisch"],
+    "tags": [
+      "salat",
+      "beilage",
+      "schwedisch"
+    ],
     "passtZu": "Köttbullar mit Pommes",
-    "quelle": { "name": "Eigenes Rezept" },
+    "quelle": {
+      "name": "Eigenes Rezept"
+    },
     "zutaten": [
-      { "menge": 2, "einheit": "Stück", "name": "Salatgurke" },
-      { "menge": 1, "einheit": "TL", "name": "Salz", "vorrat": true },
-      { "menge": 6, "einheit": "EL", "name": "heller Essig", "vorrat": true },
-      { "menge": 4, "einheit": "EL", "name": "Wasser oder mildes Öl", "vorrat": true },
-      { "menge": 1, "einheit": "EL", "name": "Zucker", "vorrat": true },
-      { "menge": null, "einheit": "etwas", "name": "weißer Pfeffer", "vorrat": true },
-      { "menge": 1, "einheit": "Bund", "name": "Dill" }
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Salatgurke"
+      },
+      {
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Salz",
+        "vorrat": true
+      },
+      {
+        "menge": 6,
+        "einheit": "EL",
+        "name": "heller Essig",
+        "vorrat": true
+      },
+      {
+        "menge": 4,
+        "einheit": "EL",
+        "name": "Wasser oder mildes Öl",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Zucker",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "weißer Pfeffer",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "Bund",
+        "name": "Dill"
+      }
     ],
     "schritte": [
       "Die Gurken waschen und ungeschält in sehr dünne Scheiben hobeln.",
@@ -30,22 +69,82 @@
     "id": "nudelsalat-jamie-oliver",
     "titel": "Der beste Nudelsalat",
     "portionen": 4,
-    "tags": ["salat", "pasta", "vegetarisch", "grillen"],
+    "tags": [
+      "salat",
+      "pasta",
+      "vegetarisch",
+      "grillen"
+    ],
     "passtZu": "Grillen oder als leichtes Mittagessen",
-    "quelle": { "name": "Jamie Oliver", "url": "https://www.jamieoliver.com/recipes/pasta/the-best-pasta-salad/" },
+    "quelle": {
+      "name": "Jamie Oliver",
+      "url": "https://www.jamieoliver.com/recipes/pasta/the-best-pasta-salad/"
+    },
     "zutaten": [
-      { "menge": 310, "einheit": "g", "name": "kleine Muschelnudeln (Conchiglie)" },
-      { "menge": 3, "einheit": "Zehe", "name": "Knoblauch" },
-      { "menge": 255, "einheit": "g", "name": "gelbe Kirschtomaten" },
-      { "menge": 255, "einheit": "g", "name": "rote Kirschtomaten" },
-      { "menge": 1, "einheit": "Handvoll", "name": "schwarze Oliven, entsteint" },
-      { "menge": 1, "einheit": "Bund", "name": "Schnittlauch" },
-      { "menge": 1, "einheit": "Bund", "name": "Basilikum" },
-      { "menge": 0.5, "einheit": "Stück", "name": "Salatgurke" },
-      { "menge": 4, "einheit": "EL", "name": "Weißweinessig", "vorrat": true },
-      { "menge": 7, "einheit": "EL", "name": "natives Olivenöl extra", "vorrat": true },
-      { "menge": null, "einheit": "", "name": "Meersalz", "vorrat": true },
-      { "menge": null, "einheit": "", "name": "schwarzer Pfeffer, frisch gemahlen", "vorrat": true }
+      {
+        "menge": 310,
+        "einheit": "g",
+        "name": "kleine Muschelnudeln (Conchiglie)"
+      },
+      {
+        "menge": 3,
+        "einheit": "Zehe",
+        "name": "Knoblauch"
+      },
+      {
+        "menge": 255,
+        "einheit": "g",
+        "name": "gelbe Kirschtomaten"
+      },
+      {
+        "menge": 255,
+        "einheit": "g",
+        "name": "rote Kirschtomaten"
+      },
+      {
+        "menge": 1,
+        "einheit": "Handvoll",
+        "name": "schwarze Oliven, entsteint"
+      },
+      {
+        "menge": 1,
+        "einheit": "Bund",
+        "name": "Schnittlauch"
+      },
+      {
+        "menge": 1,
+        "einheit": "Bund",
+        "name": "Basilikum"
+      },
+      {
+        "menge": 0.5,
+        "einheit": "Stück",
+        "name": "Salatgurke"
+      },
+      {
+        "menge": 4,
+        "einheit": "EL",
+        "name": "Weißweinessig",
+        "vorrat": true
+      },
+      {
+        "menge": 7,
+        "einheit": "EL",
+        "name": "natives Olivenöl extra",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Meersalz",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "schwarzer Pfeffer, frisch gemahlen",
+        "vorrat": true
+      }
     ],
     "schritte": [
       "Reichlich Salzwasser zum Kochen bringen. Nudeln und die ganzen Knoblauchzehen hineingeben und die Nudeln al dente kochen.",
@@ -60,27 +159,126 @@
     "id": "koettbullar-rahmsosse",
     "titel": "Köttbullar in Rahmsoße",
     "portionen": 4,
-    "tags": ["hauptgericht", "fleisch", "schwedisch"],
+    "tags": [
+      "hauptgericht",
+      "fleisch",
+      "schwedisch"
+    ],
     "passtZu": "Pommes, Salzkartoffeln oder Kartoffelpüree und Preiselbeeren",
-    "quelle": { "name": "PDF-Ausdruck, Website unbekannt" },
+    "quelle": {
+      "name": "PDF-Ausdruck, Website unbekannt"
+    },
     "zutaten": [
-      { "gruppe": "Köttbullar", "menge": 700, "einheit": "g", "name": "Rinderhackfleisch (oder gemischt)" },
-      { "gruppe": "Köttbullar", "menge": 1, "einheit": "Stück", "name": "Ei" },
-      { "gruppe": "Köttbullar", "menge": 1, "einheit": "Stück", "name": "altes Brötchen (oder Toast oder 1–2 EL Semmelbrösel)" },
-      { "gruppe": "Köttbullar", "menge": null, "einheit": "etwas", "name": "Milch zum Einweichen", "vorrat": true },
-      { "gruppe": "Köttbullar", "menge": 1, "einheit": "Bund", "name": "Petersilie (oder TK)" },
-      { "gruppe": "Köttbullar", "menge": 1, "einheit": "Stück", "name": "Zwiebel" },
-      { "gruppe": "Köttbullar", "menge": 1, "einheit": "EL", "name": "Senf", "vorrat": true },
-      { "gruppe": "Köttbullar", "menge": null, "einheit": "", "name": "Salz und Pfeffer", "vorrat": true },
-      { "gruppe": "Köttbullar", "menge": null, "einheit": "etwas", "name": "Öl zum Anbraten", "vorrat": true },
-      { "gruppe": "Rahmsoße", "menge": 1, "einheit": "Stück", "name": "Zwiebel" },
-      { "gruppe": "Rahmsoße", "menge": null, "einheit": "etwas", "name": "Butter", "vorrat": true },
-      { "gruppe": "Rahmsoße", "menge": 250, "einheit": "ml", "name": "Sahne" },
-      { "gruppe": "Rahmsoße", "menge": null, "einheit": "etwas", "name": "Weißwein (optional)" },
-      { "gruppe": "Rahmsoße", "menge": 1, "einheit": "Glas", "name": "Rinder- oder Bratenfond" },
-      { "gruppe": "Rahmsoße", "menge": 2, "einheit": "EL", "name": "Senf", "vorrat": true },
-      { "gruppe": "Rahmsoße", "menge": null, "einheit": "", "name": "Salz und Pfeffer", "vorrat": true },
-      { "gruppe": "Rahmsoße", "menge": null, "einheit": "etwas", "name": "Stärke oder Soßenbinder", "vorrat": true }
+      {
+        "gruppe": "Köttbullar",
+        "menge": 700,
+        "einheit": "g",
+        "name": "Rinderhackfleisch (oder gemischt)"
+      },
+      {
+        "gruppe": "Köttbullar",
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Ei"
+      },
+      {
+        "gruppe": "Köttbullar",
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "altes Brötchen (oder Toast oder 1–2 EL Semmelbrösel)"
+      },
+      {
+        "gruppe": "Köttbullar",
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Milch zum Einweichen",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Köttbullar",
+        "menge": 1,
+        "einheit": "Bund",
+        "name": "Petersilie (oder TK)"
+      },
+      {
+        "gruppe": "Köttbullar",
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Zwiebel"
+      },
+      {
+        "gruppe": "Köttbullar",
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Senf",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Köttbullar",
+        "menge": null,
+        "einheit": "",
+        "name": "Salz und Pfeffer",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Köttbullar",
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Öl zum Anbraten",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Rahmsoße",
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Zwiebel"
+      },
+      {
+        "gruppe": "Rahmsoße",
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Butter",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Rahmsoße",
+        "menge": 250,
+        "einheit": "ml",
+        "name": "Sahne"
+      },
+      {
+        "gruppe": "Rahmsoße",
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Weißwein (optional)"
+      },
+      {
+        "gruppe": "Rahmsoße",
+        "menge": 1,
+        "einheit": "Glas",
+        "name": "Rinder- oder Bratenfond"
+      },
+      {
+        "gruppe": "Rahmsoße",
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Senf",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Rahmsoße",
+        "menge": null,
+        "einheit": "",
+        "name": "Salz und Pfeffer",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Rahmsoße",
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Stärke oder Soßenbinder",
+        "vorrat": true
+      }
     ],
     "schritte": [
       {
@@ -110,23 +308,107 @@
     "id": "huehnerbeine-ofen-sauce",
     "titel": "Hühnerbeine aus dem Ofen mit Bratensauce",
     "portionen": 4,
-    "tags": ["hauptgericht", "geflügel", "ofen"],
-    "quelle": { "name": "Eigenes Rezept" },
+    "tags": [
+      "hauptgericht",
+      "geflügel",
+      "ofen"
+    ],
+    "quelle": {
+      "name": "Eigenes Rezept"
+    },
     "zutaten": [
-      { "gruppe": "Hühnerbeine", "menge": 4, "einheit": "Stück", "name": "Hühnerbeine mit Rückenstück" },
-      { "gruppe": "Hühnerbeine", "menge": 2, "einheit": "EL", "name": "Öl", "vorrat": true },
-      { "gruppe": "Hühnerbeine", "menge": 2, "einheit": "TL", "name": "Paprikapulver edelsüß", "vorrat": true },
-      { "gruppe": "Hühnerbeine", "menge": 0.5, "einheit": "TL", "name": "Chilipulver oder Chiliflocken", "vorrat": true },
-      { "gruppe": "Hühnerbeine", "menge": null, "einheit": "", "name": "Salz und Pfeffer", "vorrat": true },
-      { "gruppe": "Sauce", "menge": 1, "einheit": "Stück", "name": "Zwiebel" },
-      { "gruppe": "Sauce", "menge": 1, "einheit": "Stück", "name": "Karotte (optional)" },
-      { "gruppe": "Sauce", "menge": 1, "einheit": "Zehe", "name": "Knoblauch (optional)" },
-      { "gruppe": "Sauce", "menge": 1, "einheit": "EL", "name": "Tomatenmark", "vorrat": true },
-      { "gruppe": "Sauce", "menge": null, "einheit": "etwas", "name": "Weißwein (optional)" },
-      { "gruppe": "Sauce", "menge": 600, "einheit": "ml", "name": "Wasser", "vorrat": true },
-      { "gruppe": "Sauce", "menge": null, "einheit": "etwas", "name": "Speisestärke oder kalte Butter", "vorrat": true },
-      { "gruppe": "Sauce", "menge": null, "einheit": "etwas", "name": "Sahne (optional)" },
-      { "gruppe": "Sauce", "menge": null, "einheit": "", "name": "Salz", "vorrat": true }
+      {
+        "gruppe": "Hühnerbeine",
+        "menge": 4,
+        "einheit": "Stück",
+        "name": "Hühnerbeine mit Rückenstück"
+      },
+      {
+        "gruppe": "Hühnerbeine",
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Öl",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Hühnerbeine",
+        "menge": 2,
+        "einheit": "TL",
+        "name": "Paprikapulver edelsüß",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Hühnerbeine",
+        "menge": 0.5,
+        "einheit": "TL",
+        "name": "Chilipulver oder Chiliflocken",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Hühnerbeine",
+        "menge": null,
+        "einheit": "",
+        "name": "Salz und Pfeffer",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Sauce",
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Zwiebel"
+      },
+      {
+        "gruppe": "Sauce",
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Karotte (optional)"
+      },
+      {
+        "gruppe": "Sauce",
+        "menge": 1,
+        "einheit": "Zehe",
+        "name": "Knoblauch (optional)"
+      },
+      {
+        "gruppe": "Sauce",
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Tomatenmark",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Sauce",
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Weißwein (optional)"
+      },
+      {
+        "gruppe": "Sauce",
+        "menge": 600,
+        "einheit": "ml",
+        "name": "Wasser",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Sauce",
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Speisestärke oder kalte Butter",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Sauce",
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Sahne (optional)"
+      },
+      {
+        "gruppe": "Sauce",
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true
+      }
     ],
     "schritte": [
       {
@@ -163,5 +445,2079 @@
       }
     ],
     "notizen": "Die Sauce stammt aus dem Chat, Zutaten und Zeiten für die Hühnerbeine selbst sind Standardwerte. Bei Abweichung anpassen."
+  },
+  {
+    "id": "sesamnudeln-mit-gurke",
+    "titel": "Sesamnudeln mit Gurke",
+    "portionen": 2,
+    "tags": [
+      "hauptgericht",
+      "nudeln",
+      "asiatisch",
+      "vegetarisch",
+      "schnell"
+    ],
+    "quelle": {
+      "name": "Ian Fujimoto",
+      "url": "https://www.youtube.com/watch?v=8ivRX-eyydE"
+    },
+    "zutaten": [
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "frische Weizennudeln (für 2 Portionen)"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Sojasoße",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Reisessig",
+        "vorrat": true
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Sesamöl",
+        "vorrat": true
+      },
+      {
+        "menge": 2,
+        "einheit": "Zehe",
+        "name": "Knoblauch"
+      },
+      {
+        "menge": 2,
+        "einheit": "TL",
+        "name": "Zucker",
+        "vorrat": true
+      },
+      {
+        "menge": 2.5,
+        "einheit": "EL",
+        "name": "Sesampaste"
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Chiliöl"
+      },
+      {
+        "menge": 120,
+        "einheit": "ml",
+        "name": "Nudelwasser"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Gurke"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Sesam"
+      }
+    ],
+    "schritte": [
+      "Sojasoße, Reisessig, Sesamöl, geriebenen Knoblauch, Sesampaste, Zucker und Chiliöl verrühren und beiseitestellen. Wer es nicht scharf mag, lässt das Chiliöl weg.",
+      "Die Gurke in feine Stifte schneiden.",
+      "Die Nudeln nach Packungsangabe kochen und in eine Schüssel geben.",
+      "Etwas Nudelwasser zur Sauce geben und verrühren, bis sie dickflüssig ist und einen Löffelrücken überzieht.",
+      "Die Sauce über die Nudeln geben und gut vermengen.",
+      "Mit Sesam und Gurkenstiften anrichten."
+    ],
+    "notizen": "Nudelwasser: Quelle nennt 1/2 bis 1 cup (120-240 ml), nach Konsistenz dosieren. Nudelmenge nur als '2 Portionen' angegeben. Mengen aus US-Maßen umgerechnet. Beliebige Nudeln möglich."
+  },
+  {
+    "id": "suess-scharfe-chili-haehnchenschenkel",
+    "titel": "Süß-scharfe Chili-Hähnchenschenkel",
+    "portionen": 2,
+    "tags": [
+      "hauptgericht",
+      "geflügel",
+      "asiatisch",
+      "schnell"
+    ],
+    "quelle": {
+      "name": "Ian Fujimoto",
+      "url": "https://www.youtube.com/watch?v=DMhM-P5oli4"
+    },
+    "zutaten": [
+      {
+        "menge": 4,
+        "einheit": "Stück",
+        "name": "Hähnchenschenkel (ohne Knochen, mit Haut)"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Salz",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "weißer Pfeffer",
+        "vorrat": true
+      },
+      {
+        "menge": 6,
+        "einheit": "EL",
+        "name": "süße Chilisoße"
+      },
+      {
+        "menge": 1.5,
+        "einheit": "EL",
+        "name": "Sojasoße",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Reisessig",
+        "vorrat": true
+      },
+      {
+        "menge": 0.5,
+        "einheit": "EL",
+        "name": "Austernsoße"
+      },
+      {
+        "menge": 3,
+        "einheit": "Zehe",
+        "name": "Knoblauch"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Ingwer (ca. 1 cm)"
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Thai-Chili"
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Frühlingszwiebel"
+      }
+    ],
+    "schritte": [
+      "Die Hähnchenschenkel entbeinen, die Haut dranlassen. Trocken tupfen, mit Salz und weißem Pfeffer würzen und im Kühlschrank antrocknen lassen.",
+      "Für die Sauce süße Chilisoße, Sojasoße, Reisessig, Austernsoße, Knoblauch, Ingwer und entkernte Thai-Chili verrühren.",
+      "Die Schenkel mit der Hautseite nach unten in eine kalte Pfanne legen und die Hitze langsam hochdrehen, damit das Fett ausgelassen wird und die Haut knusprig wird.",
+      "Wenden und fertig garen.",
+      "Die Schenkel in eine saubere Pfanne geben, die Sauce hineingießen und den Bratensatz lösen. Frühlingszwiebeln dazugeben.",
+      "Die Schenkel in der Sauce wenden und kurz einkochen lassen."
+    ],
+    "notizen": "Der Creator nutzte 3 Schenkel, empfiehlt aber 4. Knoblauch 3-4 Zehen, hier 3. Ingwer '1/2 in' als ca. 1 cm gelesen. Portionenzahl geschätzt. Mengen aus US-Maßen umgerechnet."
+  },
+  {
+    "id": "ragu-bolognese-gennaro",
+    "titel": "Ragù Bolognese",
+    "portionen": 4,
+    "tags": [
+      "hauptgericht",
+      "fleisch",
+      "italienisch"
+    ],
+    "quelle": {
+      "name": "Gennaro Contaldo",
+      "url": "https://www.youtube.com/watch?v=KSIrBt6G5yQ"
+    },
+    "zutaten": [
+      {
+        "menge": 2,
+        "einheit": "Scheibe",
+        "name": "Pancetta"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Olivenöl",
+        "vorrat": true
+      },
+      {
+        "menge": 25,
+        "einheit": "g",
+        "name": "Butter"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Karotte"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Staudensellerie"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Zwiebel"
+      },
+      {
+        "menge": 200,
+        "einheit": "g",
+        "name": "Schweinehackfleisch"
+      },
+      {
+        "menge": 200,
+        "einheit": "g",
+        "name": "Rinderhackfleisch"
+      },
+      {
+        "menge": 0.5,
+        "einheit": "Glas",
+        "name": "Wein"
+      },
+      {
+        "menge": 1.5,
+        "einheit": "EL",
+        "name": "Tomatenmark"
+      },
+      {
+        "menge": 200,
+        "einheit": "ml",
+        "name": "Fleischbrühe"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Salz",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Pancetta in kleine Scheibchen schneiden. Olivenöl und Butter in einem Topf erhitzen und die Pancetta darin anbraten.",
+      "Karotte, Sellerie und Zwiebel fein würfeln und zur Pancetta geben. Weich dünsten.",
+      "Schweine- und Rinderhack dazugeben und dabei gut auseinanderdrücken, damit keine großen Klumpen entstehen. Braten, bis die ausgetretene Flüssigkeit verdampft ist und das Fett am Rand austritt (Sofrito).",
+      "Mit einem guten halben Glas Wein ablöschen und vollständig einkochen lassen.",
+      "Tomatenmark und Brühe einrühren, bis alles gelöst ist. Leicht salzen.",
+      "Hitze auf die kleinste Stufe stellen und etwa 2 Stunden köcheln lassen. Zwischendurch prüfen und bei Bedarf etwas Flüssigkeit nachgießen."
+    ],
+    "notizen": "Mengen im Transkript teils schwer verständlich: Pancetta als 2 dicke Scheiben, Wein als halbes Glas, Tomatenmark als 1,5 EL gelesen. Portionenzahl geschätzt. Die Brühe lieber selbst kochen."
+  },
+  {
+    "id": "panna-cotta-mit-heidelbeersauce",
+    "titel": "Panna Cotta mit Heidelbeersauce",
+    "portionen": 4,
+    "tags": [
+      "dessert"
+    ],
+    "quelle": {
+      "name": "Steve | The Vivaldi Way",
+      "url": "https://www.youtube.com/watch?v=ETJ9VQmRS5g"
+    },
+    "zutaten": [
+      {
+        "menge": 480,
+        "einheit": "ml",
+        "name": "Sahne",
+        "gruppe": "Panna Cotta"
+      },
+      {
+        "menge": 100,
+        "einheit": "g",
+        "name": "Zucker",
+        "vorrat": true,
+        "gruppe": "Panna Cotta"
+      },
+      {
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Vanilleextrakt",
+        "gruppe": "Panna Cotta"
+      },
+      {
+        "menge": 4,
+        "einheit": "Stück",
+        "name": "Gelatineblatt",
+        "gruppe": "Panna Cotta"
+      },
+      {
+        "menge": 300,
+        "einheit": "g",
+        "name": "Heidelbeeren",
+        "gruppe": "Heidelbeersauce"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Zucker",
+        "vorrat": true,
+        "gruppe": "Heidelbeersauce"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Zitrone",
+        "gruppe": "Heidelbeersauce"
+      },
+      {
+        "menge": 120,
+        "einheit": "ml",
+        "name": "Wasser",
+        "vorrat": true,
+        "gruppe": "Heidelbeersauce"
+      }
+    ],
+    "schritte": [
+      {
+        "gruppe": "Heidelbeersauce",
+        "schritte": [
+          "Heidelbeeren mit Zucker, dem Saft der ganzen Zitrone, der abgeriebenen Schale (Schalenstücke mit in den Topf geben) und Wasser aufsetzen.",
+          "Die Beeren mit einer Gabel leicht andrücken, sodass sie nur aufplatzen und kein Püree entsteht.",
+          "Kurz köcheln, die Zitronenschalen entfernen. Die Sauce darf etwas stückig bleiben, sie dickt im Kühlschrank noch nach."
+        ]
+      },
+      {
+        "gruppe": "Panna Cotta",
+        "schritte": [
+          "Gelatineblätter in kaltem Wasser einweichen.",
+          "Sahne mit Zucker und Vanilleextrakt im Topf bis kurz vor dem Kochen erhitzen, dann vom Herd nehmen.",
+          "Die Gelatine gut ausdrücken und in der heißen Sahne auflösen.",
+          "Die Masse durch ein Sieb in ein Messgefäß gießen und in 5-oz-Förmchen (ca. 150 ml) füllen. Luftblasen lassen sich mit einem Brenner entfernen.",
+          "Mindestens 6 Stunden, am besten über Nacht, im Kühlschrank fest werden lassen.",
+          "Zum Stürzen die Förmchen ca. 15 Sekunden in heißes Wasser stellen, am Rand leicht andrücken, auf einen Teller stürzen und schütteln, bis sich die Panna Cotta löst.",
+          "Mit der Heidelbeersauce und nach Wunsch einem Minzblatt anrichten."
+        ]
+      }
+    ],
+    "notizen": "Mengen aus US-Maßen umgerechnet. Portionenzahl geschätzt (Förmchen à ca. 150 ml). Heidelbeeren: ein 'Pint' als ca. 300 g gelesen. Alles lässt sich am Vortag vorbereiten."
+  },
+  {
+    "id": "karamellisierte-zwiebel-pasta-vegan",
+    "titel": "Vegane Pasta mit karamellisierten Zwiebeln",
+    "portionen": 2,
+    "tags": [
+      "pasta",
+      "vegan",
+      "hauptgericht",
+      "italienisch"
+    ],
+    "quelle": {
+      "name": "Ahmad Noori",
+      "url": "https://www.youtube.com/watch?v=U_mCvQT8Agc"
+    },
+    "zutaten": [
+      {
+        "menge": 225,
+        "einheit": "g",
+        "name": "Pasta",
+        "gruppe": "Pasta"
+      },
+      {
+        "menge": 3,
+        "einheit": "Stück",
+        "name": "Zwiebel",
+        "gruppe": "Pasta"
+      },
+      {
+        "menge": 3,
+        "einheit": "EL",
+        "name": "Olivenöl",
+        "vorrat": true,
+        "gruppe": "Pasta"
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Butter (optional)",
+        "gruppe": "Pasta"
+      },
+      {
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Zucker (optional)",
+        "vorrat": true,
+        "gruppe": "Pasta"
+      },
+      {
+        "menge": 4,
+        "einheit": "Zehe",
+        "name": "Knoblauch",
+        "gruppe": "Pasta"
+      },
+      {
+        "menge": 180,
+        "einheit": "ml",
+        "name": "Hafersahne",
+        "gruppe": "Sauce"
+      },
+      {
+        "menge": 100,
+        "einheit": "g",
+        "name": "Parmesan",
+        "gruppe": "Sauce"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Chiliöl",
+        "gruppe": "Sauce"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "geräuchertes Paprikapulver",
+        "vorrat": true,
+        "gruppe": "Sauce"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Zwiebelpulver",
+        "vorrat": true,
+        "gruppe": "Sauce"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Knoblauchpulver",
+        "vorrat": true,
+        "gruppe": "Sauce"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Oregano",
+        "vorrat": true,
+        "gruppe": "Sauce"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Paprikapulver edelsüß",
+        "vorrat": true,
+        "gruppe": "Sauce"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true,
+        "gruppe": "Sauce"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Pfeffer",
+        "vorrat": true,
+        "gruppe": "Sauce"
+      }
+    ],
+    "schritte": [
+      {
+        "gruppe": "Pasta",
+        "schritte": [
+          "Zwiebeln in dünne Scheiben schneiden und in Olivenöl (und Butter) bei mittlerer Hitze langsam goldbraun karamellisieren, nach Wunsch mit etwas Zucker.",
+          "Knoblauch hacken und kurz mitbraten.",
+          "Pasta in Salzwasser bissfest kochen."
+        ]
+      },
+      {
+        "gruppe": "Sauce",
+        "schritte": [
+          "Hafersahne, Parmesan und Chiliöl zu den Zwiebeln geben und mit den Gewürzen abschmecken.",
+          "Die abgetropfte Pasta unterheben und servieren."
+        ]
+      }
+    ],
+    "notizen": "Mengen aus US-Maßen umgerechnet (Kommentar eines Zuschauers, nicht vom Creator). Zwiebelmenge '3-4 große', hier 3 angesetzt. Portionenzahl geschätzt. Das Video liefert weder Beschreibung der Schritte noch Transkript; die Schritte sind aus der Zutatenliste und der Beschreibung abgeleitet, Garzeiten nicht angegeben. Vegan mit pflanzlicher Butter und veganem Parmesan."
+  },
+  {
+    "id": "suesses-salatdressing-mit-brauner-zucker",
+    "titel": "Süßes Salatdressing mit braunem Zucker",
+    "portionen": 8,
+    "tags": [
+      "dressing",
+      "salat",
+      "vegan",
+      "schnell"
+    ],
+    "quelle": {
+      "name": "Steve | The Vivaldi Way",
+      "url": "https://www.youtube.com/watch?v=fpp73Yp52Lg"
+    },
+    "zutaten": [
+      {
+        "menge": 100,
+        "einheit": "g",
+        "name": "brauner Zucker",
+        "vorrat": true
+      },
+      {
+        "menge": 120,
+        "einheit": "ml",
+        "name": "weißer Essig",
+        "vorrat": true
+      },
+      {
+        "menge": 180,
+        "einheit": "ml",
+        "name": "Pflanzenöl",
+        "vorrat": true
+      },
+      {
+        "menge": 0.5,
+        "einheit": "Stück",
+        "name": "Zwiebel"
+      }
+    ],
+    "schritte": [
+      "Brauner Zucker, Essig und Öl in ein Schraubglas geben.",
+      "Die halbe Zwiebel dazugeben, Glas verschließen und kräftig schütteln.",
+      "Sparsam über den Salat träufeln. Salz und Pfeffer erst beim Mischen an den Salat geben, nicht ins Dressing."
+    ],
+    "notizen": "Mengen aus US-Maßen umgerechnet (brauner Zucker ca. 100 g für 1/2 cup). Portionenzahl geschätzt. Passt zu zartem Blattsalat wie Bostonsalat mit etwas Frühlingszwiebel. Zwiebel im Video nur als 'about a half an onion' genannt, Schnittform unklar."
+  },
+  {
+    "id": "zitronige-kichererbsensuppe",
+    "titel": "Zitronige Kichererbsensuppe",
+    "portionen": 4,
+    "tags": [
+      "suppe",
+      "vegan",
+      "hauptgericht"
+    ],
+    "quelle": {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/watch?v=F7tiFWYNIEI"
+    },
+    "zutaten": [
+      {
+        "menge": 2,
+        "einheit": "Dose",
+        "name": "Kichererbsen"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Karotte"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Zwiebel"
+      },
+      {
+        "menge": 5,
+        "einheit": "Zehe",
+        "name": "Knoblauch"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Dill"
+      },
+      {
+        "menge": 60,
+        "einheit": "g",
+        "name": "Langkornreis"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Olivenöl",
+        "vorrat": true
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Tomatenmark"
+      },
+      {
+        "menge": 2,
+        "einheit": "TL",
+        "name": "Oregano",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Koriander, gemahlen",
+        "vorrat": true
+      },
+      {
+        "menge": 0.5,
+        "einheit": "TL",
+        "name": "Kurkuma",
+        "vorrat": true
+      },
+      {
+        "menge": 0.5,
+        "einheit": "TL",
+        "name": "Chiliflocken",
+        "vorrat": true
+      },
+      {
+        "menge": 960,
+        "einheit": "ml",
+        "name": "Gemüsebrühe"
+      },
+      {
+        "menge": 120,
+        "einheit": "ml",
+        "name": "Hafermilch"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Zitrone"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Zitronensaft"
+      },
+      {
+        "menge": 30,
+        "einheit": "g",
+        "name": "Hefeflocken"
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "weißes Miso"
+      },
+      {
+        "menge": 85,
+        "einheit": "g",
+        "name": "Babyspinat"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Pfeffer",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Beide Dosen Kichererbsen abgießen und abspülen, getrennt halten. Karotten sehr fein würfeln, die Zwiebel hacken, den Knoblauch fein hacken und reichlich Dill hacken.",
+      "Reichlich Olivenöl in einem Topf bei mittlerer bis hoher Hitze erhitzen. Karotten und Zwiebel mit ein paar Prisen Salz etwa 10 Minuten anschwitzen, bis sie weich und leicht gebräunt sind.",
+      "Tomatenmark, Oregano, Koriander, Kurkuma und Chiliflocken abmessen. Knoblauch zugeben und etwa 2 Minuten unter Rühren braten, dann die Tomatenmark-Gewürz-Mischung gründlich unterrühren. Brennt es an, mit einem Schuss Wasser oder Brühe ablöschen.",
+      "Reis zugeben und etwa 1 Minute mitrösten. Eine Dose Kichererbsen mit Salz und Pfeffer untermischen.",
+      "Brühe und die Hälfte des Dills zugeben, aufkochen, abdecken und bei niedriger Hitze etwa 15 Minuten köcheln lassen, bis der Reis weich ist.",
+      "Für das Püree die zweite Dose Kichererbsen mit Hafermilch, Zitronenabrieb, Zitronensaft, Hefeflocken, Miso, Salz und Pfeffer cremig mixen.",
+      "Das Püree in die Suppe rühren, Spinat zugeben und 1 bis 2 Minuten bei etwas höherer Hitze zusammenfallen lassen.",
+      "Mit mehr Zitronensaft, dem restlichen Dill und Pfeffer abschmecken. Mit Brot servieren."
+    ],
+    "notizen": "Portionenzahl geschätzt. Mengen aus US-Maßen umgerechnet. Menge von Karotten, Dill, Olivenöl und Koriander wird im Video nicht genannt. Statt Miso geht auch 1 TL Sojasoße; statt Dill Basilikum oder Petersilie."
+  },
+  {
+    "id": "cane-sauce",
+    "titel": "Cane's Sauce",
+    "portionen": 8,
+    "tags": [
+      "sauce",
+      "dip",
+      "amerikanisch",
+      "schnell"
+    ],
+    "quelle": {
+      "name": "Ian Fujimoto",
+      "url": "https://www.youtube.com/watch?v=LzD6xfmYy_U"
+    },
+    "zutaten": [
+      {
+        "menge": 240,
+        "einheit": "ml",
+        "name": "Mayonnaise"
+      },
+      {
+        "menge": 120,
+        "einheit": "ml",
+        "name": "Ketchup",
+        "vorrat": true
+      },
+      {
+        "menge": 1.5,
+        "einheit": "EL",
+        "name": "Worcestersoße"
+      },
+      {
+        "menge": 3,
+        "einheit": "Zehe",
+        "name": "Knoblauch"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Pfeffer",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Knoblauch fein reiben.",
+      "Mayonnaise, Ketchup, Worcestersoße und Knoblauch verrühren.",
+      "Mit Salz und reichlich frisch gemahlenem schwarzem Pfeffer abschmecken."
+    ],
+    "notizen": "Mengen aus US-Maßen umgerechnet. Knoblauch laut Beschreibung 3 bis 4 Zehen. Portionenzahl geschätzt. Frischer Knoblauch, kein Pulver."
+  },
+  {
+    "id": "griechische-weisse-sauce",
+    "titel": "Griechische weiße Sauce",
+    "portionen": 4,
+    "tags": [
+      "sauce",
+      "dip",
+      "schnell"
+    ],
+    "quelle": {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/watch?v=gAL9Z5qmrfg"
+    },
+    "zutaten": [
+      {
+        "menge": 112,
+        "einheit": "g",
+        "name": "Mayonnaise"
+      },
+      {
+        "menge": 30,
+        "einheit": "ml",
+        "name": "Essig",
+        "vorrat": true
+      },
+      {
+        "menge": 14,
+        "einheit": "g",
+        "name": "Zucker",
+        "vorrat": true
+      },
+      {
+        "menge": 7,
+        "einheit": "g",
+        "name": "Dill"
+      }
+    ],
+    "schritte": [
+      "Dill fein hacken.",
+      "Mayonnaise, Essig, Zucker und Dill gut verrühren.",
+      "Zu Hähnchen, Rind oder Reis servieren."
+    ],
+    "notizen": "Mengen aus dem Videotitel (4 oz, 1 oz, 1/2 oz, 1/4 oz), aus US-Maßen umgerechnet. Essigsorte wird nicht genannt. Portionenzahl geschätzt."
+  },
+  {
+    "id": "pico-de-gallo",
+    "titel": "Pico de Gallo",
+    "portionen": 4,
+    "tags": [
+      "salat",
+      "dip",
+      "sauce",
+      "vegetarisch",
+      "mexikanisch",
+      "schnell"
+    ],
+    "quelle": {
+      "name": "Jose.elcook",
+      "url": "https://www.youtube.com/watch?v=m99oDgnR55U"
+    },
+    "zutaten": [
+      {
+        "menge": 4,
+        "einheit": "Stück",
+        "name": "Tomate"
+      },
+      {
+        "menge": 0.5,
+        "einheit": "Stück",
+        "name": "Zwiebel"
+      },
+      {
+        "menge": 2,
+        "einheit": "Zehe",
+        "name": "Knoblauch"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Jalapeño"
+      },
+      {
+        "menge": 1,
+        "einheit": "Bund",
+        "name": "Koriander"
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Limette"
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Olivenöl",
+        "vorrat": true
+      },
+      {
+        "menge": 0.5,
+        "einheit": "Packung",
+        "name": "Hühnerbrühpulver",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Salz",
+        "vorrat": true
+      },
+      {
+        "menge": 0.25,
+        "einheit": "TL",
+        "name": "Pfeffer",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Tomaten entkernen und würfeln. Die Kerne samt Saft abseihen und den Saft für Suppen oder Saucen aufheben.",
+      "Zwiebel, Knoblauch, Jalapeño und Koriander fein hacken.",
+      "Alles in einer Schüssel mit dem Saft der Limetten, Olivenöl, Brühpulver, Salz und Pfeffer gut vermischen.",
+      "Zum Schluss mit Salz abschmecken."
+    ],
+    "notizen": "Rezept aus dem angepinnten Creator-Kommentar. Portionenzahl geschätzt. Weiße Zwiebel kann durch rote ersetzt werden. Beim Schneiden der Jalapeño Handschuhe tragen."
+  },
+  {
+    "id": "locro",
+    "titel": "Locro",
+    "portionen": 6,
+    "tags": [
+      "hauptgericht",
+      "suppe",
+      "fleisch",
+      "südamerikanisch"
+    ],
+    "quelle": {
+      "name": "Andy Cooks",
+      "url": "https://www.youtube.com/watch?v=3Cn36msKbWk"
+    },
+    "zutaten": [
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Zwiebel"
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Chorizo"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Salz",
+        "vorrat": true
+      },
+      {
+        "menge": 0.5,
+        "einheit": "EL",
+        "name": "Kreuzkümmel, gemahlen",
+        "vorrat": true
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Schweinerippchen (Rack)"
+      },
+      {
+        "menge": 160,
+        "einheit": "g",
+        "name": "weiße Bohnen (trocken)"
+      },
+      {
+        "menge": 2,
+        "einheit": "l",
+        "name": "Hühnerbrühe"
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "rote Paprika"
+      },
+      {
+        "menge": 0.25,
+        "einheit": "Stück",
+        "name": "Kürbis (z. B. Kabocha)"
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Frühlingszwiebel"
+      },
+      {
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Chiliflocken",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Paprikapulver",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Olivenöl",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Bohnen über Nacht in Wasser einweichen.",
+      "Einen großen Schmortopf mit Deckel bei mittlerer bis hoher Hitze erhitzen. Olivenöl, in Scheiben geschnittene Zwiebeln, eine große Prise Salz und gewürfelte Chorizo hineingeben und garen, bis die Zwiebeln Farbe annehmen.",
+      "Kreuzkümmel einrühren und 2-3 Minuten weitergaren. Rippchen, eingeweichte Bohnen und Hühnerbrühe zugeben, aufkochen und bei niedriger Hitze etwa 1 Stunde köcheln lassen, bis sich das Fleisch von den Knochen löst.",
+      "Rippchen herausnehmen. Gewürfelten Kürbis und Paprika in den Topf geben. Fleisch von den Knochen lösen, in etwa 2 cm große Würfel schneiden und zurück in den Topf geben.",
+      "Weitere 45-60 Minuten köcheln lassen, bis der Kürbis weich ist und zu zerfallen beginnt.",
+      "Für das Topping Frühlingszwiebelringe, Chiliflocken, Paprikapulver und reichlich Olivenöl in einer Pfanne leicht köcheln lassen.",
+      "Locro in Schalen füllen und mit dem scharfen Frühlingszwiebelöl beträufeln."
+    ],
+    "notizen": "Portionenzahl geschätzt. Mengen aus US-Maßen umgerechnet (Quelle nennt bereits Gramm/Liter). Menge Schweinerippchen: 2 Racks."
+  },
+  {
+    "id": "pasta-alla-gricia",
+    "titel": "Pasta alla Gricia",
+    "portionen": 4,
+    "tags": [
+      "pasta",
+      "italienisch",
+      "hauptgericht",
+      "fleisch"
+    ],
+    "quelle": {
+      "name": "Piatto Recipes",
+      "url": "https://www.piattorecipes.com/authentic-pasta-alla-gricia-recipe/",
+      "video": "https://www.youtube.com/watch?v=BG3YdYMiB-U"
+    },
+    "zutaten": [
+      {
+        "menge": 320,
+        "einheit": "g",
+        "name": "Spaghetti"
+      },
+      {
+        "menge": 160,
+        "einheit": "g",
+        "name": "Guanciale"
+      },
+      {
+        "menge": 160,
+        "einheit": "g",
+        "name": "Pecorino Romano"
+      },
+      {
+        "menge": 120,
+        "einheit": "ml",
+        "name": "Weißwein"
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "schwarzer Pfeffer",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Den Pfeffer frisch mahlen und in einer Pfanne etwa 1 Minute anrösten, dann beiseitestellen.",
+      "Den Guanciale in Streifen schneiden und ohne zusätzliches Fett bei mittlerer bis niedriger Hitze langsam auslassen. Erst zum Schluss die Hitze erhöhen, damit er außen knusprig und innen weich wird.",
+      "Währenddessen die Pasta in Salzwasser kochen, aber nur etwa drei Viertel der angegebenen Garzeit.",
+      "Den knusprigen Guanciale mit dem Weißwein ablöschen, den Guanciale herausnehmen und das ausgetretene Fett mit dem Bratensatz in der Pfanne lassen.",
+      "Die vorgegarte Pasta mit einigen Kellen heißem Nudelwasser in die Pfanne geben und darin fertig garen. Pfeffer und Guanciale unterrühren.",
+      "Den Pecorino fein reiben und mit nach und nach zugegebenem heißem Nudelwasser zu einer glatten, ricottaartigen Paste verrühren. Die Temperatur dabei unter etwa 60 °C halten, sonst wird die Sauce klumpig.",
+      "Pfanne vom Herd nehmen, die Käsepaste unterrühren und die Pasta sofort servieren."
+    ],
+    "notizen": "Mengen aus US-Maßen umgerechnet (Angaben in Gramm aus der Beschreibung). Statt Guanciale geht auch Pancetta oder Bauchspeck. Pasta nach dem Käse nicht mehr stark erhitzen."
+  },
+  {
+    "id": "chicken-lo-mein",
+    "titel": "Chicken Lo Mein",
+    "portionen": 3,
+    "tags": [
+      "nudeln",
+      "chinesisch",
+      "asiatisch",
+      "geflügel",
+      "hauptgericht",
+      "schnell"
+    ],
+    "quelle": {
+      "name": "Ian Fujimoto",
+      "url": "https://www.youtube.com/watch?v=Y5QUQqUBMjI"
+    },
+    "zutaten": [
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Hähnchenbrust"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true
+      },
+      {
+        "menge": 0.5,
+        "einheit": "TL",
+        "name": "Natron",
+        "vorrat": true
+      },
+      {
+        "menge": 450,
+        "einheit": "g",
+        "name": "Lo-Mein-Nudeln"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Karotte"
+      },
+      {
+        "menge": 0.5,
+        "einheit": "Stück",
+        "name": "Zwiebel"
+      },
+      {
+        "menge": 70,
+        "einheit": "g",
+        "name": "Weißkohl"
+      },
+      {
+        "menge": 4,
+        "einheit": "EL",
+        "name": "helle Sojasoße",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "dunkle Sojasoße",
+        "vorrat": true
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Austernsoße"
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Sesamöl"
+      },
+      {
+        "menge": 3,
+        "einheit": "EL",
+        "name": "Zucker",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "weißer Pfeffer",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Wasser",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Öl",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Die Hähnchenbrust in dünne Scheiben schneiden und mit einem Schuss Sojasoße, Salz, Natron und etwas Wasser vermengen (Water Velveting), damit das Fleisch zart und saftig bleibt.",
+      "Zwiebel, Karotte und Kohl in Streifen schneiden.",
+      "Für die Sauce helle und dunkle Sojasoße, Austernsoße, Sesamöl, Zucker, etwas Salz und weißen Pfeffer verrühren.",
+      "Die Nudeln kochen, abgießen und kalt abspülen.",
+      "Das marinierte Hähnchen in einer heißen Pfanne mit etwas Öl garen und herausnehmen.",
+      "Das Gemüse kurz scharf anbraten, bis es weich ist, aber noch Biss hat.",
+      "Die Sauce dazugeben und kurz einkochen lassen, dann Hähnchen und Nudeln zurück in die Pfanne geben und alles vermengen."
+    ],
+    "notizen": "Portionenzahl geschätzt. Kohlmenge aus '1 cup' umgerechnet (ca. 70 g geschnitten). Mengen aus US-Maßen umgerechnet. Wassermenge für das Velveting und Bratöl nennt die Quelle nicht."
+  },
+  {
+    "id": "jambalaya",
+    "titel": "Jambalaya",
+    "portionen": 6,
+    "tags": [
+      "reis",
+      "amerikanisch",
+      "hauptgericht",
+      "fleisch",
+      "geflügel",
+      "meeresfrüchte"
+    ],
+    "quelle": {
+      "name": "Andy Cooks",
+      "url": "https://www.youtube.com/watch?v=gyVg4IG4yLg"
+    },
+    "zutaten": [
+      {
+        "menge": 3,
+        "einheit": "Stück",
+        "name": "Räucherwurst"
+      },
+      {
+        "menge": 3,
+        "einheit": "EL",
+        "name": "Olivenöl",
+        "vorrat": true
+      },
+      {
+        "menge": 4,
+        "einheit": "Stück",
+        "name": "Hähnchenschenkel"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Zwiebel"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "gelbe Paprika"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "grüne Paprika"
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Staudensellerie"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Jalapeño"
+      },
+      {
+        "menge": 4,
+        "einheit": "Zehe",
+        "name": "Knoblauch"
+      },
+      {
+        "menge": 8,
+        "einheit": "Stück",
+        "name": "Thymianzweig"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Lorbeerblatt",
+        "vorrat": true
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Cajun-Gewürz",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "Dose",
+        "name": "gehackte Tomaten"
+      },
+      {
+        "menge": 740,
+        "einheit": "ml",
+        "name": "Hühnerbrühe"
+      },
+      {
+        "menge": 300,
+        "einheit": "g",
+        "name": "Langkornreis"
+      },
+      {
+        "menge": 24,
+        "einheit": "Stück",
+        "name": "Garnele"
+      },
+      {
+        "menge": 3,
+        "einheit": "Stück",
+        "name": "Frühlingszwiebel"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Einen großen Topf mit Deckel bei mittlerer bis hoher Hitze erhitzen, Olivenöl hineingeben und die in Scheiben geschnittene Wurst 3-4 Minuten anbraten.",
+      "Die in Scheiben geschnittenen Hähnchenschenkel zugeben und unter häufigem Rühren 4-5 Minuten braten, dann die gewürfelte Zwiebel zufügen und 2 Minuten mitgaren.",
+      "Beide Paprika, Sellerie, Jalapeño und Knoblauch (alles gewürfelt) mit einer Prise Salz dazugeben und weitere 3-4 Minuten braten.",
+      "Fein geschnittenen Thymian, Lorbeerblatt, Cajun-Gewürz und die gehackten Tomaten unterrühren.",
+      "Die Brühe angießen und leicht köcheln lassen. Den Reis gleichmäßig darüberstreuen und vorsichtig unterrühren.",
+      "Deckel auflegen, Hitze auf niedrig stellen und den Reis 20 Minuten garen.",
+      "Deckel abnehmen, die geschälten Garnelen auf den Reis legen und bei niedriger Hitze weitere 7 Minuten garen, bis sie durch sind.",
+      "Eine Reiskorn-Probe machen, die Garnelen unter den Reis heben, mit Frühlingszwiebelringen bestreuen und servieren."
+    ],
+    "notizen": "Mengen aus US-Maßen umgerechnet / metrisch aus der Beschreibung. Garnelen geschält und entdarmt verwenden. Vorbereitung ca. 30 Minuten, Garzeit ca. 45 Minuten."
+  },
+  {
+    "id": "spaghetti-all-amatriciana",
+    "titel": "Spaghetti all'Amatriciana",
+    "portionen": 1,
+    "tags": [
+      "pasta",
+      "italienisch",
+      "hauptgericht",
+      "schnell",
+      "fleisch"
+    ],
+    "quelle": {
+      "name": "TriggTube",
+      "url": "https://www.youtube.com/watch?v=BLpXzu4D1ZY"
+    },
+    "zutaten": [
+      {
+        "menge": 35,
+        "einheit": "g",
+        "name": "Guanciale"
+      },
+      {
+        "menge": 110,
+        "einheit": "ml",
+        "name": "Tomatenpüree"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Peperoncino"
+      },
+      {
+        "menge": 100,
+        "einheit": "g",
+        "name": "Spaghetti"
+      },
+      {
+        "menge": 30,
+        "einheit": "g",
+        "name": "Pecorino Romano"
+      }
+    ],
+    "schritte": [
+      "Spaghetti in Salzwasser al dente kochen.",
+      "Den Guanciale in einer kalten Pfanne bei niedriger Hitze knusprig braun braten. Etwas davon zum Garnieren beiseitelegen.",
+      "Tomatenpüree und Peperoncino zum Guanciale geben und neben den kochenden Nudeln köcheln lassen.",
+      "Pfanne vom Herd nehmen, die Spaghetti mit etwas Nudelwasser in der Sauce schwenken.",
+      "Frisch geriebenen Pecorino unterrühren, bis die Sauce cremig bindet.",
+      "Mit zusätzlichem Pecorino und dem beiseitegelegten Guanciale servieren."
+    ],
+    "notizen": "Peperoncino alternativ 1/2 TL Chiliflocken; für eine mildere Variante schwarzer Pfeffer. Mengen aus US-Maßen umgerechnet bzw. direkt in Gramm angegeben, als grober Anhaltspunkt zu verstehen."
+  },
+  {
+    "id": "instant-ramen-mit-erdnussbutter-und-ei",
+    "titel": "Aufgepeppte Instant-Ramen mit Erdnussbutter und Ei",
+    "portionen": 1,
+    "tags": [
+      "nudeln",
+      "asiatisch",
+      "koreanisch",
+      "hauptgericht",
+      "schnell",
+      "eier"
+    ],
+    "quelle": {
+      "name": "Andy Cooks",
+      "url": "https://www.youtube.com/watch?v=I4njYLQYqcg"
+    },
+    "zutaten": [
+      {
+        "menge": 1,
+        "einheit": "Packung",
+        "name": "Instant-Ramen (z. B. Shin Ramen Black)"
+      },
+      {
+        "menge": 500,
+        "einheit": "ml",
+        "name": "Wasser",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Erdnussbutter (crunchy)"
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Ei"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Frühlingszwiebel"
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Chili Crisp"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Hähnchenfleisch, gegart (optional)"
+      }
+    ],
+    "schritte": [
+      "Eier verquirlen. Frühlingszwiebel in Ringe schneiden, Weiß- und Grünteil getrennt halten.",
+      "Wasser in einem kleinen Topf mit allen Gewürzpäckchen und der Erdnussbutter verrühren und zum Köcheln bringen.",
+      "Nudeln hineingeben und nach etwa 45 Sekunden auflockern. Optional gegartes Hähnchen und das Weiße der Frühlingszwiebel zugeben.",
+      "Umrühren und das Ei langsam in dünnem Strahl einrühren, so dass die Brühe bindet und Eierfäden entstehen.",
+      "Vom Herd nehmen, die Hälfte des Grüns unterrühren, in eine Schüssel geben und mit restlichem Grün und etwas Chili Crisp toppen."
+    ],
+    "notizen": "Mengen aus dem Transkript gelesen: Menge Chili Crisp (hier 1 EL) und Anzahl Ramen-Packungen nicht genannt, als 1 Packung angenommen. Fertig in etwa 5 Minuten."
+  },
+  {
+    "id": "american-dressing",
+    "titel": "American Dressing",
+    "portionen": 2,
+    "tags": [
+      "dressing",
+      "salat",
+      "dip",
+      "amerikanisch",
+      "vegetarisch",
+      "schnell"
+    ],
+    "quelle": {
+      "name": "Heisse Himbeeren",
+      "url": "https://heissehimbeeren.com/american-dressing/",
+      "video": "https://www.youtube.com/watch?v=RkP3C9H1spI"
+    },
+    "zutaten": [
+      {
+        "menge": 100,
+        "einheit": "g",
+        "name": "Joghurt"
+      },
+      {
+        "menge": 4,
+        "einheit": "EL",
+        "name": "Mayonnaise"
+      },
+      {
+        "menge": 3,
+        "einheit": "EL",
+        "name": "Ketchup",
+        "vorrat": true
+      },
+      {
+        "menge": 2,
+        "einheit": "Zehe",
+        "name": "Knoblauch"
+      },
+      {
+        "menge": 1,
+        "einheit": "Prise",
+        "name": "Paprikapulver",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Pfeffer",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Joghurt, Mayonnaise und Ketchup in einer Schüssel verrühren.",
+      "Knoblauch pressen oder reiben und unterrühren.",
+      "Paprikapulver einrühren und mit Salz und Pfeffer abschmecken."
+    ],
+    "notizen": "Im Kühlschrank 3 bis 4 Tage haltbar. Für eine dünnere Konsistenz nach und nach Wasser oder Milch zugeben. Passt auch als Burgersoße oder Gemüsedip. Mit Sojajoghurt und veganer Mayo auch vegan."
+  },
+  {
+    "id": "chili-garlic-noodles",
+    "titel": "Chili Garlic Noodles mit Hackfleisch",
+    "portionen": 2,
+    "tags": [
+      "nudeln",
+      "asiatisch",
+      "chinesisch",
+      "hauptgericht",
+      "schnell",
+      "fleisch"
+    ],
+    "quelle": {
+      "name": "Ian Fujimoto",
+      "url": "https://www.youtube.com/watch?v=h6VO3aXOHd8"
+    },
+    "zutaten": [
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Nudeln (Portionen)"
+      },
+      {
+        "menge": 60,
+        "einheit": "ml",
+        "name": "neutrales Öl",
+        "vorrat": true
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Chiliflocken",
+        "vorrat": true
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Sojasoße",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "schwarzer Essig"
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Zucker",
+        "vorrat": true
+      },
+      {
+        "menge": 4,
+        "einheit": "Zehe",
+        "name": "Knoblauch"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Ingwer (ca. 1 cm)"
+      },
+      {
+        "menge": 4,
+        "einheit": "Stück",
+        "name": "Frühlingszwiebel"
+      },
+      {
+        "menge": 225,
+        "einheit": "g",
+        "name": "Hackfleisch (Schwein)"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Sesam"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Knoblauch grob hacken, Ingwer reiben, Frühlingszwiebeln würfeln.",
+      "Sojasoße, schwarzen Essig, Zucker, Chiliflocken und Sesam in einer Schüssel zur Sauce mischen.",
+      "Reichlich Öl in einer heißen Pfanne erhitzen, Knoblauch, Ingwer und Frühlingszwiebeln darin anbraten, bis es duftet.",
+      "Hackfleisch und etwas Salz zugeben und gut anbraten.",
+      "Sauce dazugeben, etwa 1 Minute köcheln lassen, dann die gekochten Nudeln unterheben."
+    ],
+    "notizen": "Mengen aus US-Maßen umgerechnet (1/4 cup = 60 ml, 1/2 lb = 225 g). Chiliflocken: Beschreibung nennt 3 EL, der angepinnte Kommentar des Creators 2 EL, hier 2 EL übernommen. Im Video wird Gochugaru empfohlen, sonst normale Chiliflocken. Fertig in etwa 10 Minuten."
+  },
+  {
+    "id": "giant-chocolate-chip-cookies",
+    "titel": "Riesige Chocolate Chip Cookies mit Pecannüssen",
+    "portionen": 8,
+    "tags": [
+      "dessert",
+      "backen",
+      "amerikanisch",
+      "vegetarisch"
+    ],
+    "quelle": {
+      "name": "Jose.elcook",
+      "url": "https://www.youtube.com/watch?v=n4_v0hhO4JA"
+    },
+    "zutaten": [
+      {
+        "menge": 335,
+        "einheit": "g",
+        "name": "Butter"
+      },
+      {
+        "menge": 185,
+        "einheit": "g",
+        "name": "brauner Zucker"
+      },
+      {
+        "menge": 150,
+        "einheit": "g",
+        "name": "Zucker",
+        "vorrat": true
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Ei"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Eigelb"
+      },
+      {
+        "menge": 450,
+        "einheit": "g",
+        "name": "Mehl",
+        "vorrat": true
+      },
+      {
+        "menge": 10,
+        "einheit": "g",
+        "name": "Speisestärke",
+        "vorrat": true
+      },
+      {
+        "menge": 4,
+        "einheit": "g",
+        "name": "Natron",
+        "vorrat": true
+      },
+      {
+        "menge": 6,
+        "einheit": "g",
+        "name": "Salz",
+        "vorrat": true
+      },
+      {
+        "menge": 400,
+        "einheit": "g",
+        "name": "Schokotropfen"
+      },
+      {
+        "menge": 200,
+        "einheit": "g",
+        "name": "Pecannuss"
+      }
+    ],
+    "schritte": [
+      "Ofen auf 190 °C vorheizen.",
+      "Weiche Butter mit braunem und weißem Zucker 3 bis 4 Minuten auf mittlerer bis hoher Stufe cremig aufschlagen.",
+      "Eier und Eigelb nacheinander jeweils gut einarbeiten.",
+      "Mehl, Salz, Speisestärke und Natron separat verquirlen, dann zur Butter-Masse geben und nur kurz verrühren, bis alles gerade vermengt ist.",
+      "Schokotropfen und gehackte Pecannüsse unterheben.",
+      "Teig in Kugeln zu je 200 bis 225 g (7 bis 8 oz) formen und auf ein Blech setzen.",
+      "12 bis 13 Minuten backen, bis die Oberseite hellbraun ist."
+    ],
+    "notizen": "Portionenzahl geschätzt (ca. 1,7 kg Teig, bei 200 bis 225 g je Cookie etwa 8 Stück). Mengen aus Creator-Kommentar. Gewicht und Backzeit stammen ebenfalls von dort; Pecannüsse lassen sich durch andere Nüsse ersetzen."
+  },
+  {
+    "id": "mayonnaise-selbst-gemacht",
+    "titel": "Mayonnaise selbst gemacht",
+    "portionen": 8,
+    "tags": [
+      "sauce",
+      "dip",
+      "amerikanisch",
+      "vegetarisch",
+      "schnell"
+    ],
+    "quelle": {
+      "name": "Jose.elcook",
+      "url": "https://www.youtube.com/watch?v=qGIKSosvIVE"
+    },
+    "zutaten": [
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Ei"
+      },
+      {
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Senf",
+        "vorrat": true
+      },
+      {
+        "menge": 0.5,
+        "einheit": "TL",
+        "name": "Salz",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Essig",
+        "vorrat": true
+      },
+      {
+        "menge": 0.25,
+        "einheit": "TL",
+        "name": "Pfeffer",
+        "vorrat": true
+      },
+      {
+        "menge": 240,
+        "einheit": "ml",
+        "name": "neutrales Öl",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Ei, Senf, Salz, Essig und Pfeffer in ein hohes Gefäß geben.",
+      "Öl dazugießen. Den Stabmixer ganz unten ansetzen und einschalten.",
+      "Den Mixer langsam nach oben ziehen, sodass das Öl nach und nach emulgiert. Nicht zu schnell, sonst trennt sich die Mayo."
+    ],
+    "notizen": "Mengen aus US-Maßen umgerechnet (1 cup = 240 ml). Portionenzahl geschätzt. Dijon oder gelber Senf möglich; statt Essig geht auch Zitronensaft (schmeckt besser), Essig hält im Kühlschrank länger. Im Video wird Avocadoöl bzw. Rapsöl empfohlen."
+  },
+  {
+    "id": "french-dressing-mit-sonnengetrockneter-tomate",
+    "titel": "French Dressing mit Milch und sonnengetrockneter Tomate",
+    "portionen": 4,
+    "tags": [
+      "dressing",
+      "salat",
+      "französisch",
+      "vegetarisch",
+      "schnell"
+    ],
+    "quelle": {
+      "name": "Thomas kocht",
+      "url": "https://www.youtube.com/watch?v=zi_c4HGGAhw"
+    },
+    "zutaten": [
+      {
+        "menge": 100,
+        "einheit": "ml",
+        "name": "Milch"
+      },
+      {
+        "menge": 1,
+        "einheit": "TL",
+        "name": "mittelscharfer Senf",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Schalotte"
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "sonnengetrocknete Tomate"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Weißweinessig",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Honig",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Pfeffer",
+        "vorrat": true
+      },
+      {
+        "menge": 100,
+        "einheit": "ml",
+        "name": "Rapsöl",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Schnittlauch (optional)"
+      }
+    ],
+    "schritte": [
+      "Milch, Senf, Honig, Schalotte, sonnengetrocknete Tomaten, Essig, Salz und reichlich Pfeffer in ein hohes Gefäß geben.",
+      "Mit dem Pürierstab fein pürieren.",
+      "Unter ständigem Mixen das Öl langsam einlaufen lassen, bis die gewünschte Konsistenz erreicht ist.",
+      "Nach Wunsch mit frischem Schnittlauch verfeinern."
+    ],
+    "notizen": "Im Kühlschrank höchstens 1 Woche haltbar. Öl alternativ Sonnenblumen- oder Traubenkernöl, statt Weißweinessig weißer Balsamico. Portionenzahl geschätzt. Ersatz für getrocknete Tomaten laut Kommentar: 2 bis 3 TL Tomatenmark."
+  },
+  {
+    "id": "spaghetti-butter-salbei-zitrone",
+    "titel": "Spaghetti mit Butter, Salbei und Zitrone",
+    "portionen": 2,
+    "tags": [
+      "pasta",
+      "italienisch",
+      "vegetarisch",
+      "schnell",
+      "hauptgericht"
+    ],
+    "quelle": {
+      "name": "Our Cooking Journey",
+      "url": "https://www.ourcookingjourney.com/recipe-pages/butter-sage-and-lemon-spaghetti",
+      "video": "https://www.youtube.com/watch?v=CuZD4pl8AFI"
+    },
+    "zutaten": [
+      {
+        "menge": 300,
+        "einheit": "g",
+        "name": "Spaghetti"
+      },
+      {
+        "menge": 0.5,
+        "einheit": "Stück",
+        "name": "Zitrone"
+      },
+      {
+        "menge": 20,
+        "einheit": "g",
+        "name": "Salbei"
+      },
+      {
+        "menge": 3,
+        "einheit": "EL",
+        "name": "Butter"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Grana Padano"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "schwarzer Pfeffer",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Spaghetti in reichlich Salzwasser al dente oder leicht darunter kochen.",
+      "In einer Pfanne bei mittelhoher bis hoher Hitze die Butter mit Salbeiblättern und -stielen schmelzen. Pfeffer zugeben und rühren, bis der Salbei leicht anbrät.",
+      "Bevor die Butter verbrennt, eine Kelle Nudelwasser zugeben und gut verrühren, damit die Sauce bindet.",
+      "Die Spaghetti mit einer weiteren halben Kelle Nudelwasser in die Pfanne geben und rühren, bis die Sauce cremig wird.",
+      "Den Salbei entfernen, die Hitze ausschalten und den Zitronensaft unterrühren.",
+      "Mit Pfeffer und reichlich geriebenem Grana Padano servieren."
+    ],
+    "notizen": "Mengen aus der Rezeptseite (2-3 Portionen), als 2 große Portionen angesetzt. Das Rezept nennt Spaghettoni, normale Spaghetti gehen ebenso."
+  },
+  {
+    "id": "japanisches-chicken-katsu-curry",
+    "titel": "Japanisches Chicken Katsu Curry",
+    "portionen": 2,
+    "tags": [
+      "hauptgericht",
+      "geflügel",
+      "japanisch",
+      "asiatisch"
+    ],
+    "quelle": {
+      "name": "Ian Fujimoto",
+      "url": "https://www.youtube.com/watch?v=Z4B2OaOzpmQ"
+    },
+    "zutaten": [
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Hähnchenbrust",
+        "gruppe": "Katsu"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true,
+        "gruppe": "Katsu"
+      },
+      {
+        "menge": 125,
+        "einheit": "g",
+        "name": "Mehl",
+        "vorrat": true,
+        "gruppe": "Katsu"
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Ei",
+        "gruppe": "Katsu"
+      },
+      {
+        "menge": 60,
+        "einheit": "g",
+        "name": "Panko",
+        "gruppe": "Katsu"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Frittieröl",
+        "vorrat": true,
+        "gruppe": "Katsu"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Zwiebel",
+        "gruppe": "Curry"
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Karotte",
+        "gruppe": "Curry"
+      },
+      {
+        "menge": 0.5,
+        "einheit": "Stück",
+        "name": "Apfel",
+        "gruppe": "Curry"
+      },
+      {
+        "menge": 4,
+        "einheit": "Zehe",
+        "name": "Knoblauch",
+        "gruppe": "Curry"
+      },
+      {
+        "menge": 480,
+        "einheit": "ml",
+        "name": "Hühnerbrühe",
+        "gruppe": "Curry"
+      },
+      {
+        "menge": 480,
+        "einheit": "ml",
+        "name": "Wasser",
+        "vorrat": true,
+        "gruppe": "Curry"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "japanische Curry-Würfel",
+        "gruppe": "Curry"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Worcestersoße",
+        "gruppe": "Curry"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Katsu-Soße",
+        "gruppe": "Curry"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Sojasoße",
+        "vorrat": true,
+        "gruppe": "Curry"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Butter",
+        "gruppe": "Curry"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true,
+        "gruppe": "Curry"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "weißer Pfeffer",
+        "vorrat": true,
+        "gruppe": "Curry"
+      }
+    ],
+    "schritte": [
+      {
+        "gruppe": "Katsu",
+        "schritte": [
+          "Die Hähnchenbrust zum Aufklappen einschneiden (Schmetterlingsschnitt), unter Folie flach klopfen und beidseitig salzen.",
+          "Nacheinander in Mehl, verquirltem Ei und Panko wenden.",
+          "Bei etwa 175 °C goldbraun und knusprig frittieren."
+        ]
+      },
+      {
+        "gruppe": "Curry",
+        "schritte": [
+          "Zwiebel grob hacken, Karotten und Apfel reiben, Knoblauch reiben.",
+          "In einer heißen Pfanne mit etwas Fett (im Video Hühnerfett) die Zwiebel mit Salz anbraten, bis sie leicht Farbe hat.",
+          "Karotte, Apfel und Knoblauch zugeben und einige Minuten mitbraten.",
+          "Brühe und die gleiche Menge Wasser angießen, Curry-Würfel zerbröseln und einrühren, bis sie aufgelöst sind.",
+          "Worcestersoße, Sojasoße und Katsu-Soße zugeben und alles glatt pürieren.",
+          "Mit Salz und weißem Pfeffer abschmecken, zum Schluss die kalte Butter einrühren."
+        ]
+      }
+    ],
+    "notizen": "Mengen aus der Videobeschreibung, Menge der Curry-Würfel wird nicht genannt (nach Packungsangabe dosieren). Mengen aus US-Maßen umgerechnet (Panko 1 cup als ca. 60 g gerechnet). Portionenzahl geschätzt. Serviert mit Reis."
+  },
+  {
+    "id": "pasta-tonno-orecchiette",
+    "titel": "Pasta Tonno mit Orecchiette",
+    "portionen": 2,
+    "tags": [
+      "pasta",
+      "italienisch",
+      "fisch",
+      "schnell",
+      "hauptgericht"
+    ],
+    "quelle": {
+      "name": "Brot mit Ei",
+      "url": "https://www.youtube.com/watch?v=s89wh0aaH70"
+    },
+    "zutaten": [
+      {
+        "menge": 250,
+        "einheit": "g",
+        "name": "Orecchiette"
+      },
+      {
+        "menge": 1,
+        "einheit": "Dose",
+        "name": "Thunfisch"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Schalotte"
+      },
+      {
+        "menge": 2,
+        "einheit": "Zehe",
+        "name": "Knoblauch"
+      },
+      {
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Chili"
+      },
+      {
+        "menge": 400,
+        "einheit": "g",
+        "name": "Datteltomate"
+      },
+      {
+        "menge": 1,
+        "einheit": "Glas",
+        "name": "Weißwein"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Kapern"
+      },
+      {
+        "menge": 4,
+        "einheit": "Stück",
+        "name": "Anchovisfilet"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Oliven"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Zitronenabrieb"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Petersilie"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Olivenöl",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Pfeffer",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Chili, Schalotte, Knoblauch und die Petersilienstiele klein schneiden und in Olivenöl bei niedriger Hitze anschwitzen.",
+      "Anchovisfilets zugeben und mit Weißwein ablöschen.",
+      "Tomaten klein schneiden, zugeben und etwa 10 Minuten einkochen lassen.",
+      "Kapern und Oliven klein schneiden und zusammen mit dem Thunfisch in die Sauce geben.",
+      "Die Nudeln parallel in Salzwasser al dente kochen.",
+      "Pasta in die Sauce geben und mit etwas Olivenöl und Nudelwasser zu einer cremigen Sauce emulgieren.",
+      "Mit Salz und Pfeffer abschmecken, mit Zitronenabrieb und fein gehackter Petersilie verfeinern."
+    ],
+    "notizen": "Mengen aus der Videobeschreibung. Portionenzahl geschätzt. Thunfischdose 130 g, Weißwein ca. 1 Glas."
   }
 ]
