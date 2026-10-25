@@ -1,0 +1,28 @@
+[
+  {
+    "id": "schwedischer-gurkensalat",
+    "titel": "Schwedischer Gurkensalat",
+    "portionen": 4,
+    "tags": ["salat", "beilage", "schwedisch"],
+    "passtZu": "Köttbullar mit Pommes",
+    "zutaten": [
+      { "menge": 2, "einheit": "Stück", "name": "Salatgurke" },
+      { "menge": 1, "einheit": "TL", "name": "Salz", "vorrat": true },
+      { "menge": 6, "einheit": "EL", "name": "heller Essig", "vorrat": true },
+      { "menge": 4, "einheit": "EL", "name": "Wasser oder mildes Öl", "vorrat": true },
+      { "menge": 1, "einheit": "EL", "name": "Zucker", "vorrat": true },
+      { "menge": null, "einheit": "etwas", "name": "weißer Pfeffer", "vorrat": true },
+      { "menge": 1, "einheit": "Bund", "name": "Dill" }
+    ],
+    "schritte": [
+      "Die Gurken waschen und ungeschält in sehr dünne Scheiben hobeln.",
+      "Die Scheiben mit dem Salz mischen und 15 Minuten ziehen lassen.",
+      "Das Wasser abgießen und die Scheiben gut abtropfen lassen oder leicht ausdrücken. Nicht abspülen.",
+      "Essig, Wasser oder Öl, Zucker und Pfeffer verrühren, bis sich der Zucker gelöst hat.",
+      "Den Dill hacken (etwa 4 EL) und mit dem Dressing unter die Gurkenscheiben mischen.",
+      "15 bis 30 Minuten im Kühlschrank ziehen lassen.",
+      "Vor dem Servieren probieren und nur bei Bedarf nachsalzen. Kalt servieren."
+    ],
+    "notizen": "3 EL Zucker waren viel zu süß, 1 EL reicht. Mit Wasser wird der Salat leichter, mit Öl runder."
+  }
+]

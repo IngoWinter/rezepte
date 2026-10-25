@@ -1,0 +1,279 @@
+:root {
+  --papier: #EEF1EA;
+  --flaeche: #F8FAF5;
+  --tinte: #1F3A3D;
+  --tinte-leise: #4E6466;
+  --senf: #E3B23C;
+  --senf-tinte: #1F3A3D;
+  --dill: #5F7F52;
+  --linie: #C9D1C4;
+  --titel: "Bricolage Grotesque", system-ui, sans-serif;
+  --text: "Literata", Georgia, serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papier: #142527;
+    --flaeche: #1B3033;
+    --tinte: #E6ECE3;
+    --tinte-leise: #A9B8B2;
+    --senf: #E8BC4E;
+    --dill: #9DBB8E;
+    --linie: #31494B;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--tinte);
+  font: 400 1.0625rem/1.65 var(--text);
+}
+
+a { color: inherit; text-underline-offset: 0.18em; }
+
+:focus-visible { outline: 3px solid var(--senf); outline-offset: 2px; border-radius: 4px; }
+
+.kopf {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1rem 16px;
+  font-family: var(--titel);
+  font-weight: 500;
+}
+
+.marke { font-weight: 800; font-size: 1.125rem; text-decoration: none; }
+
+.zur-liste { text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; }
+
+.zaehler {
+  min-width: 1.5rem;
+  height: 1.5rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  background: var(--senf);
+  color: var(--senf-tinte);
+  font-size: 0.8125rem;
+  font-weight: 800;
+  display: inline-grid;
+  place-items: center;
+}
+
+.zaehler[hidden] { display: none; }
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0.5rem 16px 4rem;
+}
+
+main:focus { outline: none; }
+
+h1, h2 { font-family: var(--titel); line-height: 1.05; margin: 0; }
+
+.seitentitel {
+  font-size: clamp(2.25rem, 9vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 1rem 0 1.5rem;
+}
+
+.rezepttitel {
+  font-size: clamp(2.75rem, 12vw, 4.75rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+  margin: 0.75rem 0 0.75rem;
+  hyphens: auto;
+}
+
+h2 { font-size: 1.375rem; font-weight: 800; margin-bottom: 0.75rem; }
+
+.passt { color: var(--tinte-leise); font-style: italic; margin: 0; }
+
+.zurueck { font-family: var(--titel); font-weight: 500; color: var(--tinte-leise); }
+
+.block { margin-top: 2.5rem; }
+
+.suche {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  font: inherit;
+  color: var(--tinte);
+  background: var(--flaeche);
+  border: 2px solid var(--linie);
+  border-radius: 10px;
+}
+
+.suche:focus { border-color: var(--tinte); outline: none; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
+
+.tag {
+  font: 500 0.9375rem/1 var(--titel);
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--dill);
+  background: transparent;
+  color: var(--dill);
+  cursor: pointer;
+}
+
+.tag[aria-pressed="true"] { background: var(--dill); color: var(--papier); }
+
+.rezeptliste, .zutaten, .einkauf, .auswahl { list-style: none; margin: 0; padding: 0; }
+
+.rezeptlink {
+  display: block;
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--linie);
+  text-decoration: none;
+}
+
+.rezeptliste li:last-child .rezeptlink { border-bottom: 1px solid var(--linie); }
+
+.rezeptlink-titel { display: block; font: 800 1.5rem/1.15 var(--titel); letter-spacing: -0.01em; }
+
+.rezeptlink:hover .rezeptlink-titel { text-decoration: underline; text-underline-offset: 0.15em; }
+
+.rezeptlink-info { color: var(--tinte-leise); font-size: 0.9375rem; }
+
+.zutaten-kopf {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.zutaten-kopf h2 { margin: 0; }
+
+.stepper { display: flex; align-items: center; gap: 0.6rem; }
+
+.stepper button {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  border: none;
+  background: var(--senf);
+  color: var(--senf-tinte);
+  font: 800 1.5rem/1 var(--titel);
+  cursor: pointer;
+}
+
+.stepper button:disabled { opacity: 0.35; cursor: default; }
+
+.stepper output { font: 500 1rem var(--titel); min-width: 6.5rem; text-align: center; font-variant-numeric: tabular-nums; }
+
+.zutaten li {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 1rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px dashed var(--linie);
+}
+
+.menge { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.schritte { margin: 0; padding-left: 1.4rem; }
+
+.schritte li { padding-left: 0.4rem; margin-bottom: 0.85rem; }
+
+.schritte li::marker { font: 800 1rem var(--titel); color: var(--dill); }
+
+.notiz p {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  background: var(--flaeche);
+  border-left: 4px solid var(--senf);
+  border-radius: 0 8px 8px 0;
+}
+
+.aktionen { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 1.5rem; }
+
+.haupt, .neben {
+  display: inline-block;
+  font: 800 1rem/1 var(--titel);
+  padding: 0.95rem 1.3rem;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.haupt { background: var(--senf); color: var(--senf-tinte); border: 2px solid var(--senf); }
+
+.neben { background: transparent; color: var(--tinte); border: 2px solid var(--linie); }
+
+.status { margin: 0; color: var(--tinte-leise); }
+
+.leer { color: var(--tinte-leise); padding: 1rem 0; }
+
+.auswahl li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--linie);
+}
+
+.auswahl a { font: 800 1.125rem var(--titel); flex: 1; }
+
+.auswahl span { color: var(--tinte-leise); font-size: 0.9375rem; }
+
+.entfernen {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: none;
+  background: transparent;
+  color: var(--tinte-leise);
+  font-size: 1.5rem;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.einkauf label {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px dashed var(--linie);
+  cursor: pointer;
+}
+
+.einkauf input {
+  appearance: none;
+  flex: none;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin: 0;
+  border: 2px solid var(--tinte);
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.einkauf input:checked { background: var(--dill); border-color: var(--dill); }
+
+.einkauf input:checked::after {
+  content: "";
+  width: 0.45rem;
+  height: 0.8rem;
+  border: solid var(--papier);
+  border-width: 0 3px 3px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.einkauf input:checked + span { text-decoration: line-through; color: var(--tinte-leise); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
