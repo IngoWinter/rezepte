@@ -25,5 +25,35 @@
       "Vor dem Servieren probieren und nur bei Bedarf nachsalzen. Kalt servieren."
     ],
     "notizen": "3 EL Zucker waren viel zu süß, 1 EL reicht. Mit Wasser wird der Salat leichter, mit Öl runder."
+  },
+  {
+    "id": "nudelsalat-jamie-oliver",
+    "titel": "Der beste Nudelsalat",
+    "portionen": 4,
+    "tags": ["salat", "pasta", "vegetarisch", "grillen"],
+    "passtZu": "Grillen oder als leichtes Mittagessen",
+    "quelle": { "name": "Jamie Oliver", "url": "https://www.jamieoliver.com/recipes/pasta/the-best-pasta-salad/" },
+    "zutaten": [
+      { "menge": 310, "einheit": "g", "name": "kleine Muschelnudeln (Conchiglie)" },
+      { "menge": 3, "einheit": "Zehe", "name": "Knoblauch" },
+      { "menge": 255, "einheit": "g", "name": "gelbe Kirschtomaten" },
+      { "menge": 255, "einheit": "g", "name": "rote Kirschtomaten" },
+      { "menge": 1, "einheit": "Handvoll", "name": "schwarze Oliven, entsteint" },
+      { "menge": 1, "einheit": "Bund", "name": "Schnittlauch" },
+      { "menge": 1, "einheit": "Bund", "name": "Basilikum" },
+      { "menge": 0.5, "einheit": "Stück", "name": "Salatgurke" },
+      { "menge": 4, "einheit": "EL", "name": "Weißweinessig", "vorrat": true },
+      { "menge": 7, "einheit": "EL", "name": "natives Olivenöl extra", "vorrat": true },
+      { "menge": null, "einheit": "", "name": "Meersalz", "vorrat": true },
+      { "menge": null, "einheit": "", "name": "schwarzer Pfeffer, frisch gemahlen", "vorrat": true }
+    ],
+    "schritte": [
+      "Reichlich Salzwasser zum Kochen bringen. Nudeln und die ganzen Knoblauchzehen hineingeben und die Nudeln al dente kochen.",
+      "Abgießen und unter kaltem Wasser abkühlen lassen. Den Knoblauch für das Dressing beiseitelegen, die Nudeln in eine große Schüssel geben.",
+      "Tomaten, Oliven, Schnittlauch (etwa 2 EL), eine Handvoll Basilikum und die Gurke in Stücke schneiden, die etwa halb so groß sind wie die Nudeln. Alles zu den Nudeln geben.",
+      "Den gekochten Knoblauch im Mörser zerdrücken und mit Essig und Olivenöl verrühren.",
+      "Das Dressing über den Salat geben, untermischen und mit Salz und Pfeffer abschmecken."
+    ],
+    "notizen": "Original: 15 Minuten Zubereitung, vegetarisch und ohne Milchprodukte."
   }
 ]
