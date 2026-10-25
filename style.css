@@ -183,6 +183,20 @@ h2 { font-size: 1.375rem; font-weight: 800; margin-bottom: 0.75rem; }
   border-bottom: 1px dashed var(--linie);
 }
 
+.zutaten li.gruppe {
+  display: block;
+  padding: 1.25rem 0 0.4rem;
+  border-bottom: none;
+  font: 800 1.0625rem var(--titel);
+  color: var(--dill);
+}
+
+.zutaten li.gruppe:first-child { padding-top: 0; }
+
+h3 { font: 800 1.0625rem var(--titel); color: var(--dill); margin: 1.5rem 0 0.75rem; }
+
+h2 + h3 { margin-top: 0; }
+
 .menge { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
 
 .schritte { margin: 0; padding-left: 1.4rem; }

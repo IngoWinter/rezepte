@@ -19,8 +19,8 @@ Neues Objekt in `rezepte.json` eintragen:
 | `id` | ja | URL-Kürzel, klein, mit Bindestrichen |
 | `titel` | ja | |
 | `portionen` | ja | Grundmenge, auf die sich die Zutaten beziehen |
-| `zutaten` | ja | Liste aus `menge` (Zahl oder `null`), `einheit`, `name`, optional `vorrat: true` |
-| `schritte` | ja | Liste der Arbeitsschritte |
+| `zutaten` | ja | Liste aus `menge` (Zahl oder `null`), `einheit`, `name`, optional `vorrat: true` und `gruppe` (z. B. "Rahmsoße") |
+| `schritte` | ja | Liste der Arbeitsschritte, oder bei Gruppen eine Liste aus `{ "gruppe": …, "schritte": [...] }` |
 | `quelle` | ja | `name` und optional `url` der Original-Rezeptseite, z. B. `{ "name": "Chefkoch", "url": "https://…" }`. Ohne `url` erscheint nur der Name. |
 | `tags` | nein | für den Filter in der Übersicht |
 | `passtZu` | nein | Beilagen- oder Kombi-Hinweis |

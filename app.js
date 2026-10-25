@@ -42,6 +42,10 @@ function quelle(q) {
   return `<p class="quelle">Quelle: ${link}</p>`;
 }
 
+function schritteListe(schritte) {
+  return `<ol class="schritte">${schritte.map(s => `<li>${esc(s)}</li>`).join('')}</ol>`;
+}
+
 function findeRezept(id) {
   return rezepte.find(r => r.id === id);
 }
@@ -124,7 +128,9 @@ function zeigeRezept(id) {
 
     <section class="block">
       <h2>Zubereitung</h2>
-      <ol class="schritte">${r.schritte.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
+      ${typeof r.schritte[0] === 'string'
+        ? schritteListe(r.schritte)
+        : r.schritte.map(g => `<h3>${esc(g.gruppe)}</h3>${schritteListe(g.schritte)}`).join('')}
     </section>
 
     ${r.notizen ? `<section class="block notiz"><h2>Notiz</h2><p>${esc(r.notizen)}</p></section>` : ''}`;
@@ -133,7 +139,8 @@ function zeigeRezept(id) {
     const faktor = portionen / r.portionen;
     document.getElementById('portionen').textContent = `${portionen} ${portionen === 1 ? 'Portion' : 'Portionen'}`;
     document.getElementById('weniger').disabled = portionen <= 1;
-    document.getElementById('zutaten').innerHTML = r.zutaten.map(z =>
+    document.getElementById('zutaten').innerHTML = r.zutaten.map((z, i) =>
+      (z.gruppe && z.gruppe !== r.zutaten[i - 1]?.gruppe ? `<li class="gruppe">${esc(z.gruppe)}</li>` : '') +
       `<li><span class="menge">${menge(z, faktor)}</span><span>${esc(z.name)}</span></li>`).join('');
 
     const gewaehlt = einkauf.auswahl[r.id];

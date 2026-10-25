@@ -55,5 +55,55 @@
       "Das Dressing über den Salat geben, untermischen und mit Salz und Pfeffer abschmecken."
     ],
     "notizen": "Original: 15 Minuten Zubereitung, vegetarisch und ohne Milchprodukte."
+  },
+  {
+    "id": "koettbullar-rahmsosse",
+    "titel": "Köttbullar in Rahmsoße",
+    "portionen": 4,
+    "tags": ["hauptgericht", "fleisch", "schwedisch"],
+    "passtZu": "Pommes, Salzkartoffeln oder Kartoffelpüree und Preiselbeeren",
+    "quelle": { "name": "PDF-Ausdruck, Website unbekannt" },
+    "zutaten": [
+      { "gruppe": "Köttbullar", "menge": 700, "einheit": "g", "name": "Rinderhackfleisch (oder gemischt)" },
+      { "gruppe": "Köttbullar", "menge": 1, "einheit": "Stück", "name": "Ei" },
+      { "gruppe": "Köttbullar", "menge": 1, "einheit": "Stück", "name": "altes Brötchen (oder Toast oder 1–2 EL Semmelbrösel)" },
+      { "gruppe": "Köttbullar", "menge": null, "einheit": "etwas", "name": "Milch zum Einweichen", "vorrat": true },
+      { "gruppe": "Köttbullar", "menge": 1, "einheit": "Bund", "name": "Petersilie (oder TK)" },
+      { "gruppe": "Köttbullar", "menge": 1, "einheit": "Stück", "name": "Zwiebel" },
+      { "gruppe": "Köttbullar", "menge": 1, "einheit": "EL", "name": "Senf", "vorrat": true },
+      { "gruppe": "Köttbullar", "menge": null, "einheit": "", "name": "Salz und Pfeffer", "vorrat": true },
+      { "gruppe": "Köttbullar", "menge": null, "einheit": "etwas", "name": "Öl zum Anbraten", "vorrat": true },
+      { "gruppe": "Rahmsoße", "menge": 1, "einheit": "Stück", "name": "Zwiebel" },
+      { "gruppe": "Rahmsoße", "menge": null, "einheit": "etwas", "name": "Butter", "vorrat": true },
+      { "gruppe": "Rahmsoße", "menge": 250, "einheit": "ml", "name": "Sahne" },
+      { "gruppe": "Rahmsoße", "menge": null, "einheit": "etwas", "name": "Weißwein (optional)" },
+      { "gruppe": "Rahmsoße", "menge": 1, "einheit": "Glas", "name": "Rinder- oder Bratenfond" },
+      { "gruppe": "Rahmsoße", "menge": 2, "einheit": "EL", "name": "Senf", "vorrat": true },
+      { "gruppe": "Rahmsoße", "menge": null, "einheit": "", "name": "Salz und Pfeffer", "vorrat": true },
+      { "gruppe": "Rahmsoße", "menge": null, "einheit": "etwas", "name": "Stärke oder Soßenbinder", "vorrat": true }
+    ],
+    "schritte": [
+      {
+        "gruppe": "Köttbullar",
+        "schritte": [
+          "Petersilie (etwa 3 EL) und Zwiebel fein hacken. Das Brötchen in etwas Milch einweichen und ausdrücken.",
+          "Hackfleisch, Ei, Senf, Brötchen, Zwiebel und Petersilie in einer Schüssel mit Salz und Pfeffer vermengen, mit den Händen oder dem Handrührgerät.",
+          "Die Masse eine halbe Stunde kalt stellen, dann lassen sich die Bällchen besser formen.",
+          "Mit den Händen kleine Bällchen formen.",
+          "Öl in einer beschichteten Pfanne erhitzen, die Köttbullar heiß anbraten, dann die Temperatur etwas herunterdrehen. Nach etwa 2 Minuten wenden. Sie müssen nicht ganz durchgebraten sein.",
+          "Aus der Pfanne nehmen und warm halten, z. B. im Ofen bei etwa 100 Grad für 15 Minuten."
+        ]
+      },
+      {
+        "gruppe": "Rahmsoße",
+        "schritte": [
+          "Die Soße in derselben Pfanne zubereiten, der Bratensatz gibt Geschmack. Die zweite Zwiebel fein würfeln und in etwas Butter glasig braten.",
+          "Optional mit einem großen Schluck Weißwein ablöschen. Fond, Sahne und Senf dazugeben und kräftig mit Salz und Pfeffer würzen.",
+          "Einkochen lassen. Ist die Soße zu flüssig, mit Stärke oder Soßenbinder andicken. Stärke vorher in kaltem Wasser auflösen.",
+          "Die Köttbullar in die Soße geben und zusammen servieren."
+        ]
+      }
+    ],
+    "notizen": "Die zweite Zwiebel für die Soße ist im Original optional. Dazu passt der schwedische Gurkensalat."
   }
 ]
