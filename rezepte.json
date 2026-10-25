@@ -105,5 +105,63 @@
       }
     ],
     "notizen": "Die zweite Zwiebel für die Soße ist im Original optional. Dazu passt der schwedische Gurkensalat."
+  },
+  {
+    "id": "huehnerbeine-ofen-sauce",
+    "titel": "Hühnerbeine aus dem Ofen mit Bratensauce",
+    "portionen": 4,
+    "tags": ["hauptgericht", "geflügel", "ofen"],
+    "quelle": { "name": "Eigenes Rezept" },
+    "zutaten": [
+      { "gruppe": "Hühnerbeine", "menge": 4, "einheit": "Stück", "name": "Hühnerbeine mit Rückenstück" },
+      { "gruppe": "Hühnerbeine", "menge": 2, "einheit": "EL", "name": "Öl", "vorrat": true },
+      { "gruppe": "Hühnerbeine", "menge": 2, "einheit": "TL", "name": "Paprikapulver edelsüß", "vorrat": true },
+      { "gruppe": "Hühnerbeine", "menge": 0.5, "einheit": "TL", "name": "Chilipulver oder Chiliflocken", "vorrat": true },
+      { "gruppe": "Hühnerbeine", "menge": null, "einheit": "", "name": "Salz und Pfeffer", "vorrat": true },
+      { "gruppe": "Sauce", "menge": 1, "einheit": "Stück", "name": "Zwiebel" },
+      { "gruppe": "Sauce", "menge": 1, "einheit": "Stück", "name": "Karotte (optional)" },
+      { "gruppe": "Sauce", "menge": 1, "einheit": "Zehe", "name": "Knoblauch (optional)" },
+      { "gruppe": "Sauce", "menge": 1, "einheit": "EL", "name": "Tomatenmark", "vorrat": true },
+      { "gruppe": "Sauce", "menge": null, "einheit": "etwas", "name": "Weißwein (optional)" },
+      { "gruppe": "Sauce", "menge": 600, "einheit": "ml", "name": "Wasser", "vorrat": true },
+      { "gruppe": "Sauce", "menge": null, "einheit": "etwas", "name": "Speisestärke oder kalte Butter", "vorrat": true },
+      { "gruppe": "Sauce", "menge": null, "einheit": "etwas", "name": "Sahne (optional)" },
+      { "gruppe": "Sauce", "menge": null, "einheit": "", "name": "Salz", "vorrat": true }
+    ],
+    "schritte": [
+      {
+        "gruppe": "Vorbereiten",
+        "schritte": [
+          "Die Rückenstücke von den Hühnerbeinen abtrennen und überschüssiges Fett abschneiden. Beides ist für die Sauce.",
+          "Den Ofen auf 200 Grad Ober-/Unterhitze vorheizen. Die Sauce zuerst ansetzen, die Hühnerbeine kommen in den Ofen, während sie köchelt."
+        ]
+      },
+      {
+        "gruppe": "Sauce",
+        "schritte": [
+          "Fett auslassen: Das abgeschnittene Fett in einem Topf bei mittlerer Hitze ausbraten, bis sich flüssiges Fett gebildet hat. Die Grieben herausnehmen.",
+          "Rückenstücke anrösten: Mit dem Messer oder der Geflügelschere in kleine Stücke hacken, mehr Bruchfläche gibt mehr Geschmack. Im Fett 10 bis 12 Minuten kräftig braun anrösten. Das ist der wichtigste Schritt, die Farbe am Topfboden wird später die Farbe der Sauce.",
+          "Gemüse dazu: Die Zwiebel grob würfeln (Schale darf dranbleiben, sie gibt Farbe), mit Karotte und Knoblauch 3 bis 4 Minuten mitrösten. Dann das Tomatenmark 1 Minute mitrösten.",
+          "Ablöschen: Einen Schuss Wein oder Wasser zugeben und den Bodensatz lösen. Einkochen lassen, dann mit ca. 600 ml Wasser auffüllen.",
+          "Köcheln: 25 bis 30 Minuten leicht köcheln lassen, ohne Deckel.",
+          "Passieren und einkochen: Durch ein Sieb gießen, die Knochen dabei gut ausdrücken. Auf ca. 250 bis 300 ml einkochen."
+        ]
+      },
+      {
+        "gruppe": "Hühnerbeine",
+        "schritte": [
+          "Öl mit Paprika, Chili, Salz und Pfeffer verrühren und die Hühnerbeine rundum damit einreiben.",
+          "Mit der Hautseite nach oben auf ein Blech legen und 40 bis 45 Minuten backen, bis die Haut knusprig ist und an der dicksten Stelle klarer Saft austritt (Kerntemperatur 80 Grad)."
+        ]
+      },
+      {
+        "gruppe": "Fertigstellen",
+        "schritte": [
+          "Den Bratensaft aus dem Blech in die Sauce geben. Darin stecken Paprika und Chili, damit passt die Sauce automatisch zum Fleisch.",
+          "Mit etwas angerührter Stärke binden oder kalte Butter einschwenken, optional einen Schuss Sahne dazu. Mit Salz abschmecken."
+        ]
+      }
+    ],
+    "notizen": "Die Sauce stammt aus dem Chat, Zutaten und Zeiten für die Hühnerbeine selbst sind Standardwerte. Bei Abweichung anpassen."
   }
 ]
