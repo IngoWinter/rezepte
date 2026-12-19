@@ -366,6 +366,12 @@
       {
         "gruppe": "Sauce",
         "menge": 1,
+        "einheit": "Stück",
+        "name": "Staudensellerie (optional)"
+      },
+      {
+        "gruppe": "Sauce",
+        "menge": 1,
         "einheit": "Zehe",
         "name": "Knoblauch (optional)"
       },
@@ -423,7 +429,7 @@
         "schritte": [
           "Fett auslassen: Das abgeschnittene Fett in einem Topf bei mittlerer Hitze ausbraten, bis sich flüssiges Fett gebildet hat. Die Grieben herausnehmen.",
           "Rückenstücke anrösten: Mit dem Messer oder der Geflügelschere in kleine Stücke hacken, mehr Bruchfläche gibt mehr Geschmack. Im Fett 10 bis 12 Minuten kräftig braun anrösten. Das ist der wichtigste Schritt, die Farbe am Topfboden wird später die Farbe der Sauce.",
-          "Gemüse dazu: Die Zwiebel grob würfeln (Schale darf dranbleiben, sie gibt Farbe), mit Karotte und Knoblauch 3 bis 4 Minuten mitrösten. Dann das Tomatenmark 1 Minute mitrösten.",
+          "Gemüse dazu: Die Zwiebel grob würfeln (Schale darf dranbleiben, sie gibt Farbe), mit Karotte, grob geschnittenem Staudensellerie und Knoblauch 3 bis 4 Minuten mitrösten. Dann das Tomatenmark 1 Minute mitrösten.",
           "Ablöschen: Einen Schuss Wein oder Wasser zugeben und den Bodensatz lösen. Einkochen lassen, dann mit ca. 600 ml Wasser auffüllen.",
           "Köcheln: 25 bis 30 Minuten leicht köcheln lassen, ohne Deckel.",
           "Passieren und einkochen: Durch ein Sieb gießen, die Knochen dabei gut ausdrücken. Auf ca. 250 bis 300 ml einkochen."
@@ -2519,5 +2525,534 @@
       "Mit Salz und Pfeffer abschmecken, mit Zitronenabrieb und fein gehackter Petersilie verfeinern."
     ],
     "notizen": "Mengen aus der Videobeschreibung. Portionenzahl geschätzt. Thunfischdose 130 g, Weißwein ca. 1 Glas."
+  },
+  {
+    "id": "schweinerueckenbraten-im-topf",
+    "titel": "Schweinerückenbraten im Topf",
+    "portionen": 4,
+    "tags": [
+      "hauptgericht",
+      "fleisch",
+      "schwein",
+      "schmoren"
+    ],
+    "passtZu": "Rotkohl, Kartoffelknödel oder Salzkartoffeln",
+    "quelle": {
+      "name": "Eigenes Rezept"
+    },
+    "zutaten": [
+      {
+        "gruppe": "Braten",
+        "menge": 1.1,
+        "einheit": "kg",
+        "name": "Schweinerücken am Stück"
+      },
+      {
+        "gruppe": "Braten",
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Senf",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Braten",
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Kümmel oder Majoran",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Braten",
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Paprikapulver edelsüß",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Braten",
+        "menge": null,
+        "einheit": "",
+        "name": "Salz und Pfeffer",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Braten",
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Öl oder Butterschmalz",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Schmorfond",
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Zwiebel"
+      },
+      {
+        "gruppe": "Schmorfond",
+        "menge": 3,
+        "einheit": "Stück",
+        "name": "Karotte"
+      },
+      {
+        "gruppe": "Schmorfond",
+        "menge": 1,
+        "einheit": "Stück",
+        "name": "Lauch (ca. 10 cm)"
+      },
+      {
+        "gruppe": "Schmorfond",
+        "menge": 2,
+        "einheit": "Zehe",
+        "name": "Knoblauch"
+      },
+      {
+        "gruppe": "Schmorfond",
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Tomatenmark",
+        "vorrat": true
+      },
+      {
+        "gruppe": "Schmorfond",
+        "menge": 400,
+        "einheit": "ml",
+        "name": "Kalbsfond oder Bratenfond (Glas)"
+      },
+      {
+        "gruppe": "Soße",
+        "menge": 100,
+        "einheit": "ml",
+        "name": "Sahne (optional)"
+      },
+      {
+        "gruppe": "Soße",
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Speisestärke",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      {
+        "gruppe": "Vorbereiten",
+        "schritte": [
+          "Fleisch 30 Minuten vorher aus dem Kühlschrank nehmen und trocken tupfen. Eine Fettschicht rautenförmig einschneiden, ohne ins Fleisch zu schneiden.",
+          "Mit Senf einreiben, mit Salz, Pfeffer, Paprika und Kümmel würzen."
+        ]
+      },
+      {
+        "gruppe": "Anbraten",
+        "schritte": [
+          "Öl in einem schweren Topf mit Deckel stark erhitzen. Fleisch rundum 8 bis 10 Minuten kräftig braun anbraten, Fettseite zuerst. Herausnehmen.",
+          "Gemüse grob würfeln und mit dem Knoblauch im Bratfett 5 Minuten rösten. Tomatenmark kurz mitrösten, mit etwas Fond ablöschen und den Bratsatz lösen. Restlichen Fond zugeben."
+        ]
+      },
+      {
+        "gruppe": "Garen",
+        "schritte": [
+          "Fleisch mit der Fettseite nach oben aufs Gemüse legen, es soll etwa zu einem Drittel in der Flüssigkeit liegen. Deckel drauf, auf kleinster Stufe sanft simmern lassen (nicht kochen), ca. 50 bis 70 Minuten. Nach der Hälfte einmal wenden.",
+          "Garpunkt: Kerntemperatur 62 bis 65 Grad (leicht rosa, saftig), höchstens 68 Grad.",
+          "Fleisch in Alufolie gewickelt 10 Minuten ruhen lassen."
+        ]
+      },
+      {
+        "gruppe": "Soße",
+        "schritte": [
+          "Fond mit dem Gemüse pürieren oder durch ein Sieb streichen. Optional Sahne zugeben, mit angerührter Stärke binden und erst jetzt abschmecken."
+        ]
+      }
+    ],
+    "notizen": "Rezept aus dem Chat (2026-11-14), für einen halben Lidl-Schweinerücken (2,3 kg Stück halbiert, andere Hälfte roh eingefroren). Rücken ist mager: nach Kerntemperatur garen, nicht nach Zeit, sonst wird er trocken. Sellerie durch Lauch und eine Karotte mehr ersetzt. Fond: Lacroix Kalbs- oder Bratenfond (REWE), Rinderfond geht auch. Brühwürfel vermeiden, zu salzig beim Einkochen. Mehr Kruste: Fettseite am Ende 2 bis 3 Minuten in der Pfanne nachbraten."
+  },
+  {
+    "id": "wiener-saftgulasch-mit-beinscheiben",
+    "titel": "Wiener Saftgulasch mit Beinscheiben",
+    "portionen": 6,
+    "tags": [
+      "hauptgericht",
+      "fleisch",
+      "rind",
+      "schmoren"
+    ],
+    "quelle": {
+      "name": "Chefkoch",
+      "url": "https://www.chefkoch.de/rezepte/1420581246895063/Wiener-Saftgulasch-mit-Beinscheiben.html"
+    },
+    "zutaten": [
+      {
+        "menge": 1,
+        "einheit": "kg",
+        "name": "Rinderbeinscheiben ohne Knochen"
+      },
+      {
+        "menge": 1,
+        "einheit": "kg",
+        "name": "weiße Zwiebeln"
+      },
+      {
+        "menge": 3,
+        "einheit": "EL",
+        "name": "Öl oder Schmalz",
+        "vorrat": true
+      },
+      {
+        "menge": 40,
+        "einheit": "g",
+        "name": "Paprikapulver edelsüß",
+        "vorrat": true
+      },
+      {
+        "menge": 2,
+        "einheit": "Zehe",
+        "name": "Knoblauch"
+      },
+      {
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Kümmel, gehackt",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "TL",
+        "name": "Majoran",
+        "vorrat": true
+      },
+      {
+        "menge": 1,
+        "einheit": "EL",
+        "name": "Tomatenmark",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "1 Spritzer",
+        "name": "Essig",
+        "vorrat": true
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true
+      }
+    ],
+    "schritte": [
+      "Zwiebeln schälen, halbieren und in Scheiben schneiden. In etwas heißem Öl oder Schmalz unter ständigem Rühren goldgelb braten.",
+      "Einen Spritzer Essig mit 60 ml Wasser mischen.",
+      "Paprizieren: Topf kurz von der Herdplatte ziehen, Paprikapulver über die Zwiebeln streuen und nur wenige Sekunden mitrühren. Sofort mit dem Wasser-Essig-Gemisch ablöschen, sonst wird der Paprika bitter. Zurück auf die Platte und das Wasser verkochen lassen.",
+      "Beinscheiben in grobe Stücke (4 bis 5 cm) schneiden und dabei die dicksten Sehnen herausschneiden, die werden erst weich, wenn das Fleisch schon zerfällt. Sehnen kleinschneiden, in ein Baumwollsäckchen füllen und mit in den Topf geben, sie geben Gelatine an die Sauce ab. Fleisch zugeben, salzen, Kümmel, Majoran, Tomatenmark und zerdrückten Knoblauch dazugeben. Im eigenen Saft dünsten.",
+      "Saft immer wieder einkochen lassen und mit sehr wenig Wasser ablöschen. Das Fleisch soll nur dünsten, nicht kochen.",
+      "Wenn das Fleisch weich ist, mit Wasser auffüllen, bis alles knapp bedeckt ist, und noch 15 Minuten leise köcheln lassen. Fertig ist es, wenn der Saft rotbraun ist. Säckchen und Knochen herausnehmen, Mark in die Sauce rühren."
+    ],
+    "notizen": "Paprizieren = mit Paprikapulver würzen (österreichisch). Original: 1/16 Liter Wasser, hier auf 60 ml gerundet. Chefkoch gibt 1 Std. an, tatsächlich 3,5 Stunden im Ofen, dann war das Fleisch butterzart. Beinscheiben von Lidl (2026-11-20) haben Knochen: mitschmoren, Mark gibt Bindung, Knochen am Ende herausnehmen. Original mit 150 g Schweineschmalz: war zu viel, das Fett wurde nach dem Kochen komplett wieder abgeschöpft. Deshalb nur so viel Fett, wie zum Braten der Zwiebeln nötig ist. Sehnen: Dicke Sehnenstränge brauchen deutlich länger als das Fleisch, bis sie zu Gelatine werden. Bei dünnen Beinscheiben zerfällt das Fleisch vorher (hier nach 3,5 h im Ofen), die Sehnen bleiben gummiartig. Deshalb die dicksten Sehnen beim Schneiden rausnehmen, dünne Häutchen dürfen drinbleiben. Bei dicken Scheiben (ab ca. 4 cm) wäre auch längeres Schmoren eine Option. Säckchen: Baumwolle mit Kordelzug, ca. 10 x 15 cm, als Einweg (z. B. Piriuuo, 20 Stück, https://www.amazon.de/dp/B0D817KJM8). Gelatine ist gelöst und geht durch den Stoff, Reste lassen sich mit dem Säckchen entfernen."
+  },
+  {
+    "id": "kartoffelpueree-mit-roestzwiebeln",
+    "titel": "Kartoffelpüree mit Röstzwiebeln",
+    "portionen": 3,
+    "tags": [
+      "beilage",
+      "kartoffeln",
+      "vegetarisch",
+      "fränkisch"
+    ],
+    "passtZu": "Nürnberger Rostbratwürstchen",
+    "quelle": {
+      "name": "Eigenes Rezept"
+    },
+    "zutaten": [
+      {
+        "menge": 800,
+        "einheit": "g",
+        "name": "mehligkochende Kartoffeln",
+        "gruppe": "Püree"
+      },
+      {
+        "menge": 200,
+        "einheit": "ml",
+        "name": "Milch",
+        "gruppe": "Püree"
+      },
+      {
+        "menge": 40,
+        "einheit": "g",
+        "name": "Butter",
+        "gruppe": "Püree"
+      },
+      {
+        "menge": null,
+        "einheit": "",
+        "name": "Salz",
+        "vorrat": true,
+        "gruppe": "Püree"
+      },
+      {
+        "menge": null,
+        "einheit": "etwas",
+        "name": "Muskatnuss",
+        "vorrat": true,
+        "gruppe": "Püree"
+      },
+      {
+        "menge": 2,
+        "einheit": "Stück",
+        "name": "Zwiebel",
+        "gruppe": "Röstzwiebeln"
+      },
+      {
+        "menge": 2,
+        "einheit": "EL",
+        "name": "Mehl",
+        "vorrat": true,
+        "gruppe": "Röstzwiebeln"
+      },
+      {
+        "menge": 4,
+        "einheit": "EL",
+        "name": "Öl",
+        "vorrat": true,
+        "gruppe": "Röstzwiebeln"
+      }
+    ],
+    "schritte": [
+      {
+        "gruppe": "Püree",
+        "schritte": [
+          "Kartoffeln schälen, in gleich große Stücke schneiden, in Salzwasser aufsetzen und ca. 20 Minuten weich kochen.",
+          "Milch mit der Butter in einem kleinen Topf erwärmen, nicht kochen lassen.",
+          "Kartoffeln abgießen, kurz ausdampfen lassen und mit dem Kartoffelstampfer zerdrücken. Die warme Milch nach und nach unterrühren, bis die Konsistenz passt (150 bis 200 ml).",
+          "Mit Salz und frisch geriebener Muskatnuss abschmecken."
+        ]
+      },
+      {
+        "gruppe": "Röstzwiebeln",
+        "schritte": [
+          "Während die Kartoffeln kochen, die Zwiebeln halbieren und in feine Halbringe schneiden. Dünn mit Mehl bestäuben und durchmischen.",
+          "Öl (oder Butterschmalz) in einer Pfanne bei mittlerer Hitze erhitzen und die Zwiebeln 10 bis 15 Minuten goldbraun braten, dabei öfter wenden.",
+          "Auf Küchenpapier abtropfen lassen und erst jetzt leicht salzen, sonst ziehen sie Wasser und werden nicht knusprig."
+        ]
+      },
+      {
+        "gruppe": "Anrichten",
+        "schritte": [
+          "Püree auf den Teller geben, die Röstzwiebeln darüber verteilen und die Rostbratwürstchen dazulegen."
+        ]
+      }
+    ],
+    "notizen": "Nicht mit dem Pürierstab arbeiten, dabei wird das Püree kleisterig. Die Würstchen in der Zwiebelpfanne braten, nachdem die Zwiebeln herausgenommen sind, das Bratfett gibt zusätzlich Geschmack."
+  },
+  {
+    "id": "haehnchen-bandnudel-pfanne-soja-limette",
+    "titel": "Hähnchen-Bandnudel-Pfanne mit Soja, Limette und Ingwer",
+    "portionen": 2,
+    "tags": [
+      "nudeln",
+      "asiatisch",
+      "geflügel",
+      "hauptgericht",
+      "schnell"
+    ],
+    "quelle": {
+      "name": "Eigenes Rezept"
+    },
+    "zutaten": [
+      { "menge": 250, "einheit": "g", "name": "Hähnchenbrustfilet", "gruppe": "Marinade" },
+      { "menge": 1, "einheit": "EL", "name": "Sojasoße", "vorrat": true, "gruppe": "Marinade" },
+      { "menge": 1, "einheit": "TL", "name": "Speisestärke", "vorrat": true, "gruppe": "Marinade" },
+      { "menge": 1.5, "einheit": "EL", "name": "Sojasoße", "vorrat": true, "gruppe": "Soße" },
+      { "menge": 1, "einheit": "EL", "name": "Austernsoße", "gruppe": "Soße" },
+      { "menge": 1, "einheit": "EL", "name": "Reisessig", "vorrat": true, "gruppe": "Soße" },
+      { "menge": 1, "einheit": "TL", "name": "Honig", "vorrat": true, "gruppe": "Soße" },
+      { "menge": 1, "einheit": "TL", "name": "Speisestärke", "vorrat": true, "gruppe": "Soße" },
+      { "menge": 100, "einheit": "ml", "name": "Wasser", "vorrat": true, "gruppe": "Soße" },
+      { "menge": 200, "einheit": "g", "name": "Bandnudeln" },
+      { "menge": 2, "einheit": "Zehe", "name": "Knoblauch" },
+      { "menge": 3, "einheit": "cm", "name": "Ingwer" },
+      { "menge": 1, "einheit": "Stück", "name": "rote Chilischote" },
+      { "menge": 3, "einheit": "Stück", "name": "Frühlingszwiebel" },
+      { "menge": 1, "einheit": "EL", "name": "neutrales Öl", "vorrat": true },
+      { "menge": 1, "einheit": "TL", "name": "geröstetes Sesamöl", "vorrat": true, "gruppe": "Zum Schluss" },
+      { "menge": 0.5, "einheit": "Stück", "name": "Limette", "gruppe": "Zum Schluss" },
+      { "menge": 1, "einheit": "EL", "name": "Sesamsaat", "vorrat": true, "gruppe": "Zum Schluss" },
+      { "menge": 0.5, "einheit": "Bund", "name": "Koriander", "gruppe": "Zum Schluss" }
+    ],
+    "schritte": [
+      "Hähnchen in feine Streifen schneiden, mit 1 EL Sojasoße und 1 TL Speisestärke vermengen und 10 Minuten ziehen lassen.",
+      "Für die Soße Sojasoße, Austernsoße, Reisessig, Honig, Speisestärke und Wasser verrühren. Knoblauch fein hacken, Ingwer reiben, Chili in Ringe schneiden. Frühlingszwiebeln in Ringe schneiden, das Weiße und das Grüne getrennt halten.",
+      "Bandnudeln in Salzwasser al dente kochen, vor dem Abgießen eine kleine Tasse Nudelwasser auffangen. Sesamsaat in einer trockenen Pfanne kurz anrösten und beiseitestellen.",
+      "Öl in einer großen Pfanne stark erhitzen und das Hähnchen in zwei Portionen 3 bis 4 Minuten anbraten, bis es Farbe hat. Liegt zu viel in der Pfanne, kocht es statt zu braten.",
+      "Knoblauch, Ingwer, Chili und das Weiße der Frühlingszwiebeln 1 Minute mitbraten.",
+      "Soße einrühren und nur kurz aufkochen, bis sie bindet. Nudeln dazugeben und durchschwenken, bei Bedarf etwas Nudelwasser zugeben.",
+      "Vom Herd nehmen, Sesamöl und den Saft der halben Limette unterheben. Mit dem Grün der Frühlingszwiebeln, Koriander und Sesam bestreuen."
+    ],
+    "notizen": "Überarbeitete Fassung einer einfachen Soja-Chili-Pfanne, bei der die Sojasoße zu stark durchschmeckte (4 EL insgesamt, jetzt 2,5 EL). Säure (Reisessig, Limette), Ingwer und Sesamöl am Ende sorgen für den Pfiff. Statt Austernsoße geht Hoisin, dann den Honig weglassen. Mehr Tiefe: 1 TL Erdnussbutter in die Soße oder Chili Crisp statt frischer Chili. Optional Brokkoli oder Paprika mit dem Knoblauch anbraten."
+  },
+  {
+    "id": "walnussmakronen",
+    "titel": "Walnussmakronen",
+    "portionen": 50,
+    "tags": [
+      "dessert",
+      "backen",
+      "weihnachten",
+      "vegetarisch"
+    ],
+    "passtZu": "Plätzchenteller, Keksdose zum Verschenken",
+    "quelle": {
+      "name": "Emmi kocht einfach",
+      "url": "https://emmikochteinfach.de/walnussmakronen-leicht-wie-woelkchen/"
+    },
+    "zutaten": [
+      { "menge": 200, "einheit": "g", "name": "Walnusskerne" },
+      { "menge": 100, "einheit": "g", "name": "Puderzucker", "vorrat": true },
+      { "menge": 2, "einheit": "Stück", "name": "Eiweiß" },
+      { "menge": 1, "einheit": "Prise", "name": "Salz", "vorrat": true },
+      { "menge": 1, "einheit": "Fläschchen", "name": "Butter-Vanille-Aroma" }
+    ],
+    "schritte": [
+      "Backofen auf 125 °C Umluft vorheizen und zwei Backbleche mit Backpapier auslegen.",
+      "Walnusshälften vierteln, also vier Stücke aus jeder Hälfte. Andere Nüsse oder Mandeln stattdessen grob hacken.",
+      "Eiweiße mit der Prise Salz sehr steif schlagen. Schüssel und Quirle müssen fettfrei sein, im Eiweiß darf kein Eigelb sein, sonst wird der Eischnee nicht fest. Am besten die Eiweiße kühlschrankkalt verarbeiten.",
+      "Erst den Puderzucker über den Eischnee streuen, dann das Backaroma darauf verteilen und etwa 1 Minute rühren, bis die Masse glänzt und sich Spitzen formen lassen. Die Reihenfolge ist wichtig: Kommt das Aroma vor dem Puderzucker dazu, zerstört das Fett darin den steifen Eischnee.",
+      "Walnussstücke vorsichtig unterheben.",
+      "Mit zwei Teelöffeln oder kleineren Espressolöffeln Häufchen auf die Bleche setzen, 1 bis 2 cm Abstand lassen.",
+      "Beide Bleche mit etwas Abstand zueinander 40 bis 45 Minuten bei 125 °C Umluft trocknen lassen. Vollständig auskühlen lassen, dann lösen sich die Makronen leicht vom Backpapier."
+    ],
+    "notizen": "Ergibt ca. 50 Stück, 10 Minuten Vorbereitung plus 40 bis 45 Minuten im Ofen. Das Fläschchen Backaroma sind 2 ml und ist optional. Ohne Oblaten und ohne Mehl, damit von Haus aus glutenfrei. Hält mindestens 14 Tage in der Keksdose; werden die Makronen trocken, ein Stück Apfel mit in die Dose legen, ohne dass es die Makronen berührt. Statt Walnüssen gehen ganze Haselnüsse, Mandeln oder Pekannüsse. Wer die Nüsse fein mixt und unterhebt, bekommt klassische Nussmakronen."
+  },
+  {
+    "id": "kokosmakronen",
+    "titel": "Kokosmakronen",
+    "portionen": 50,
+    "tags": [
+      "dessert",
+      "backen",
+      "weihnachten",
+      "vegetarisch"
+    ],
+    "passtZu": "Plätzchenteller, Keksdose zum Verschenken",
+    "quelle": {
+      "name": "Emmi kocht einfach",
+      "url": "https://emmikochteinfach.de/kokosmakronen/"
+    },
+    "zutaten": [
+      { "menge": 200, "einheit": "g", "name": "Kokosraspeln" },
+      { "menge": 160, "einheit": "g", "name": "Puderzucker", "vorrat": true },
+      { "menge": 3, "einheit": "Stück", "name": "Eiweiß" },
+      { "menge": 1, "einheit": "Prise", "name": "Salz", "vorrat": true },
+      { "menge": 5, "einheit": "Tropfen", "name": "Butter-Vanille-Aroma" },
+      { "menge": 50, "einheit": "Stück", "name": "Backoblaten (40 mm)" }
+    ],
+    "schritte": [
+      "Backofen auf 150 °C Umluft vorheizen. Umluft deshalb, weil beide Bleche gleichzeitig in den Ofen kommen.",
+      "Eier trennen und die Eiweiße mit der Prise Salz steif schlagen. Die Schüssel muss sauber und fettfrei sein, im Eiweiß darf kein Eigelb sein. Der Eischnee ist fest genug, wenn sich die Schüssel umdrehen lässt, ohne dass er sich bewegt.",
+      "Weiterrühren und dabei den Puderzucker einrieseln lassen, insgesamt 3 bis 4 Minuten. Die Baisermasse glänzt dann und zieht Spitzen. Klümpchen im Puderzucker vorher aussieben.",
+      "Erst die Kokosraspeln auf die Masse geben, darauf das Aroma, und alles sorgfältig mit dem Teigschaber unterheben, bis nichts Trockenes mehr zu sehen ist.",
+      "Oblaten auf zwei mit Backpapier ausgelegte Bleche verteilen und die Masse mit zwei Teelöffeln daraufsetzen. Gleichmäßiger wird es mit Spritzbeutel oder Plätzchenformer.",
+      "15 bis 20 Minuten backen. Während der kurzen Backzeit in Ofennähe bleiben: Die Makronen sollen hell bleiben. Beim Herausnehmen sind sie noch sehr weich und härten nach, deshalb lieber zu früh als zu spät herausholen.",
+      "Vollständig auskühlen lassen und in einer Keksdose aufbewahren."
+    ],
+    "notizen": "Ergibt ca. 50 Stück auf zwei Blechen, 15 Minuten Vorbereitung plus 15 bis 20 Minuten im Ofen. Ohne Butter und ohne Mehl, der Fettanteil kommt aus den Kokosraspeln. Mit glutenfreien Oblaten oder ganz ohne Oblaten direkt aufs Backpapier sind die Makronen glutenfrei. Hält in einer Dose aus Alu oder Weißblech etwa drei Wochen; werden sie zu hart, zwei Apfelstücke mit in die Dose legen. Zu hart gebacken heißt zu lange oder zu heiß, flach gelaufen heißt Eischnee nicht steif genug oder Zucker zu kurz eingerührt, dann noch Kokosraspeln unterrühren. Die drei übrigen Eigelbe passen zu Vanillekipferl, Butterplätzchen oder Spritzgebäck. Varianten: mit Schokostreuseln dekorieren oder in flüssige Schokolade tunken."
+  },
+  {
+    "id": "butterplaetzchen",
+    "titel": "Butterplätzchen aus Mürbeteig",
+    "portionen": 60,
+    "tags": [
+      "dessert",
+      "backen",
+      "weihnachten",
+      "vegetarisch"
+    ],
+    "passtZu": "Plätzchenteller, Backen mit Kindern",
+    "quelle": {
+      "name": "Emmi kocht einfach",
+      "url": "https://emmikochteinfach.de/butterplaetzchen/"
+    },
+    "zutaten": [
+      { "gruppe": "Teig", "menge": 250, "einheit": "g", "name": "Mehl", "vorrat": true },
+      { "gruppe": "Teig", "menge": 150, "einheit": "g", "name": "Butter" },
+      { "gruppe": "Teig", "menge": 100, "einheit": "g", "name": "Zucker", "vorrat": true },
+      { "gruppe": "Teig", "menge": 1, "einheit": "Stück", "name": "Eigelb" },
+      { "gruppe": "Teig", "menge": 1, "einheit": "Prise", "name": "Salz", "vorrat": true },
+      { "gruppe": "Zum Verzieren", "menge": 60, "einheit": "g", "name": "Puderzucker", "vorrat": true },
+      { "gruppe": "Zum Verzieren", "menge": 1.5, "einheit": "EL", "name": "Wasser", "vorrat": true },
+      { "gruppe": "Zum Verzieren", "menge": null, "einheit": "etwas", "name": "Lebensmittelfarbe" },
+      { "gruppe": "Zum Verzieren", "menge": null, "einheit": "etwas", "name": "Zuckerstreusel" }
+    ],
+    "schritte": [
+      {
+        "gruppe": "Teig",
+        "schritte": [
+          "Mehl, kalte Butter, Zucker, Eigelb und Salz vermengen. Mehl vorher sieben macht den Teig feiner. Der Teig wird am zuverlässigsten mit den Händen homogen, Hand- und Küchenmixer schaffen das je nach Gerät nicht allein.",
+          "Den noch bröseligen Teig kräftig durchkneten, ein bis zwei Minuten reichen. Flach zu einer Scheibe drücken, in Frischhaltefolie wickeln und 30 Minuten kalt stellen.",
+          "Backofen auf 180 °C Ober-/Unterhitze vorheizen.",
+          "Teig auf leicht bemehlter Arbeitsfläche höchstens 4 mm dick ausrollen und ausstechen. Nur ein Hauch Mehl, zu viel macht den Teig trocken und brüchig. Reste wieder verkneten, flach drücken und erneut ausrollen; wird der Teig dabei zu weich, noch einmal in den Kühlschrank.",
+          "Plätzchen mit Abstand auf mit Backpapier ausgelegte Bleche setzen und nacheinander auf mittlerer Schiene 8 bis 10 Minuten backen, bis die Ränder leicht gebräunt sind. Lieber hellgolden herausnehmen, sie härten beim Abkühlen nach. Vollständig auskühlen lassen.",
+          "Für goldgelben Glanz die rohen Plätzchen vor dem Backen mit verquirltem Eigelb bestreichen, ein paar Tropfen Wasser dazu machen es streichfähiger."
+        ]
+      },
+      {
+        "gruppe": "Zum Verzieren",
+        "schritte": [
+          "Puderzucker mit 1 bis 1,5 EL Wasser zu Zuckerguss anrühren, nach Belieben mit 4 bis 5 Tropfen Lebensmittelfarbe einfärben.",
+          "Erst die komplett ausgekühlten Plätzchen mit Zuckerguss bepinseln und Streusel daraufgeben."
+        ]
+      }
+    ],
+    "notizen": "Ergibt je nach Teigstärke und Ausstechern ca. 60 bis 90 Stück, 20 Minuten Vorbereitung plus 30 Minuten Kühlzeit (nicht in der Gesamtzeit enthalten) plus 8 bis 10 Minuten Backzeit je Blech. Butter kalt verarbeiten und den Teig wirklich kühlen, sonst zerlaufen die Plätzchen. Margarine und Streichzarte funktionieren nicht, es fehlt die Festigkeit. Mehl Type 405. Teig kann über Nacht im Kühlschrank bleiben, fest eingewickelt, und sollte vor dem Ausrollen kurz Zimmertemperatur annehmen. Lagerung laut Rezept bis zu 2 Wochen in einer nicht luftdichten Dose, an anderer Stelle nennt die Seite etwa drei Wochen in einer Aludose; zu hart gewordene Plätzchen mit zwei Apfelscheiben in der Dose retten. Das übrige Eiweiß passt zu Kokos- oder Walnussmakronen."
+  },
+  {
+    "id": "vanillekipferl",
+    "titel": "Vanillekipferl",
+    "portionen": 50,
+    "tags": [
+      "dessert",
+      "backen",
+      "weihnachten",
+      "vegetarisch"
+    ],
+    "passtZu": "Plätzchenteller, Keksdose zum Verschenken",
+    "quelle": {
+      "name": "Emmi kocht einfach",
+      "url": "https://emmikochteinfach.de/omas-vanillekipferl-rezept/"
+    },
+    "zutaten": [
+      { "gruppe": "Teig", "menge": 280, "einheit": "g", "name": "Mehl", "vorrat": true },
+      { "gruppe": "Teig", "menge": 200, "einheit": "g", "name": "Butter" },
+      { "gruppe": "Teig", "menge": 100, "einheit": "g", "name": "gemahlene Mandeln" },
+      { "gruppe": "Teig", "menge": 80, "einheit": "g", "name": "Zucker", "vorrat": true },
+      { "gruppe": "Teig", "menge": 2, "einheit": "Stück", "name": "Eigelb" },
+      { "gruppe": "Teig", "menge": 2, "einheit": "Stück", "name": "Vanilleschote" },
+      { "gruppe": "Teig", "menge": 1, "einheit": "Prise", "name": "Salz", "vorrat": true },
+      { "gruppe": "Zum Wälzen", "menge": 4, "einheit": "Päckchen", "name": "Bourbon-Vanillezucker" },
+      { "gruppe": "Zum Wälzen", "menge": 2, "einheit": "EL", "name": "Puderzucker", "vorrat": true }
+    ],
+    "schritte": [
+      {
+        "gruppe": "Teig",
+        "schritte": [
+          "Vanilleschoten aufschlitzen, das Mark herauskratzen, zu den gemahlenen Mandeln geben und zwischen den Händen verreiben, damit es sich verteilt.",
+          "Mehl, Zucker und die Vanille-Mandeln auf der Arbeitsfläche aufhäufen und eine Mulde hineindrücken. Eier trennen, die Eigelbe in die Mulde geben, das Eiweiß in den Kühlschrank stellen. Salz dazu und die kalte Butter in kleinen Stückchen darüber verteilen.",
+          "Alles mit Messer oder Teigkarte grob zerhacken, damit die Butter zerteilt wird, ohne dass die Hände sie erwärmen. Dann mit kalten Händen zügig zu einem glatten Teig vermengen. Hände dafür kurz unter kaltes Wasser halten.",
+          "Der Teig ist fertig, wenn er geschmeidig und nicht mehr krümelig ist. Bleibt er krümelig, esslöffelweise Wasser oder Milch einarbeiten, wirklich nur esslöffelweise. Klebt er, etwas Mehl dazu.",
+          "Teig halbieren und zu zwei Rollen von 3 bis 4 cm Durchmesser und ca. 29 cm Länge formen, einzeln in Frischhaltefolie wickeln und mindestens 30 Minuten kühlen.",
+          "Backofen auf 180 °C Ober-/Unterhitze oder 160 °C Umluft vorheizen, zwei Bleche mit Backpapier auslegen.",
+          "Eine Rolle in ca. 1 cm dicke Scheiben schneiden und jede Scheibe auf nur ganz leicht bemehlter Fläche zu einem fingerdicken Röllchen von 7 bis 10 cm Länge rollen, die Enden laufen spitz zu. Je mehr Mehl in den Teig gerät, desto brüchiger werden die Kipferl.",
+          "Röllchen auf die Bleche legen und dabei zum Hörnchen biegen. Ca. 12 Minuten backen, bei Ober-/Unterhitze nacheinander auf mittlerer Schiene. Fertig sind sie, wenn nur die Spitzen Farbe haben und sich das Kipferl verschieben lässt, die Unterseite ist dann leicht gebräunt. Gegen Ende der Backzeit danebenbleiben."
+        ]
+      },
+      {
+        "gruppe": "Zum Wälzen",
+        "schritte": [
+          "Vanillezucker und Puderzucker in einer Schüssel mischen.",
+          "Die Kipferl nach dem Backen nur so lange ruhen lassen, bis man sie anfassen kann, dann vorsichtig von beiden Seiten im Zuckergemisch wälzen oder kräftig damit bestäuben. Heiß haftet der Zucker, kalt fällt er später in der Dose wieder ab.",
+          "Auf einem Kuchengitter vollständig auskühlen lassen."
+        ]
+      }
+    ],
+    "notizen": "Ergibt ca. 50 Stück, 15 Minuten Vorbereitung plus mindestens 30 Minuten Kühlzeit plus 12 Minuten Backzeit je Blech. Das Rezept nennt 1 bis 2 Vanilleschoten, hier sind 2 eingetragen. Vanillezucker sind 4 Päckchen, ca. 30 g, dazu 2 EL Puderzucker, ca. 15 g. Butter kalt verarbeiten, keine Margarine oder Streichzarte, die Teigkonsistenz stimmt sonst nicht. Mehl Type 405, Mandeln blanchiert und gemahlen: Sie liefern kein Klebereiweiß, dadurch wird der Teig mürbe statt elastisch. Teig kann am Vortag gemacht werden, dann vor dem Formen ein paar Minuten auf Zimmertemperatur kommen lassen. Hält mindestens 14 Tage in der Keksdose. Die zwei übrigen Eiweiße passen zu Kokos- oder Walnussmakronen."
   }
 ]

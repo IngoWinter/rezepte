@@ -189,7 +189,7 @@ function einkaufsposten() {
   return [...posten.values()].sort((a, b) => a.name.localeCompare(b.name, 'de'));
 }
 
-const GANZE_EINHEITEN = ['Stück', 'Bund', 'Packung', 'Dose', 'Glas', 'Becher', 'Zehe'];
+const GANZE_EINHEITEN = ['Stück', 'Bund', 'Packung', 'Päckchen', 'Dose', 'Glas', 'Becher', 'Zehe'];
 
 function postenText(p) {
   let m = p.menge;
